@@ -341,12 +341,13 @@ D_.parallel = () => {
 
 // ----- 视频
 const CCL = 'PL8dPuuaLjXtPNZwz5_o_5uirJ8gQXnhEO';
-const media = (src, t) => `<div class="media"><iframe src="${src}" title="${esc(t)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
+const PREVIEW = /claude|anthropic/i.test(location.hostname);   // the claude.ai frame cannot show other sites
+const media = (src, t) => PREVIEW ? '' : `<div class="media"><iframe src="${src}" title="${esc(t)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`;
 D_.media = () => {
   V('media').innerHTML = head('视频与延伸学习', 'Videos', '视频来自 YouTube（英语），在 claude.ai 预览中可能放不出来，GitHub Pages 网站版可以。', 'YouTube videos in English. They may not play in the claude.ai preview.')
     + h3('Crash Course 经济学（系列课）', 'Crash Course Economics (series)') + media(`https://www.youtube-nocookie.com/embed/videoseries?list=${CCL}`, 'Crash Course Economics') + `<div class="links"><a href="https://www.youtube.com/playlist?list=${CCL}" target="_blank" rel="noopener">${esc(P('到 YouTube 打开', 'Open on YouTube'))}</a></div>`
-    + h3('The Fed Today', 'The Fed Today') + media('https://www.youtube-nocookie.com/embed/jFnH9MCdpLo', 'The Fed Today')
-    + h3('银行是怎么运作的：银行史纪录片', 'How Banks Work: history of banks') + media('https://www.youtube-nocookie.com/embed/dPBZIwP-7lk', 'How Banks Work')
+    + h3('The Fed Today', 'The Fed Today') + media('https://www.youtube-nocookie.com/embed/jFnH9MCdpLo', 'The Fed Today') + `<div class="links"><a class="alt" href="https://www.youtube.com/watch?v=jFnH9MCdpLo" target="_blank" rel="noopener">YouTube ›</a></div>`
+    + h3('银行是怎么运作的：银行史纪录片', 'How Banks Work: history of banks') + media('https://www.youtube-nocookie.com/embed/dPBZIwP-7lk', 'How Banks Work') + `<div class="links"><a class="alt" href="https://www.youtube.com/watch?v=dPBZIwP-7lk" target="_blank" rel="noopener">YouTube ›</a></div>`
     + h3('各时期视频（YouTube 搜索）', 'By period (YouTube search)') + `<div class="rlist">${MAIN.map(p => `<a class="row" style="--c:${col(p)};text-decoration:none;color:inherit" href="https://www.youtube.com/results?search_query=${enc(isEN() ? p.en + ' finance history' : p.zh + ' 金融史')}" target="_blank" rel="noopener"><span><span class="t">${esc(S(p.zh, p.en))}</span><span class="s">${esc(span(p.s, p.e))}</span></span><span class="y">YouTube ›</span></a>`).join('')}</div>`;
 };
 
@@ -493,13 +494,14 @@ const paint = () => {
   document.querySelectorAll('[data-l]').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === LANG));
   setTheme(document.documentElement.classList.contains('dark'));
 };
-const setTheme = dark => { document.documentElement.classList.toggle('dark', dark); $('themeBtn').textContent = dark ? P('浅色', 'Light') : P('深色', 'Dark'); $('themeBtn').setAttribute('aria-pressed', dark); store.set('fin-theme', dark ? 'dark' : 'light'); };
+const setTheme = dark => { document.documentElement.classList.toggle('dark', dark); $('themeBtn').textContent = dark ? P('浅色', 'Light') : P('深色', 'Dark'); $('themeBtn').setAttribute('aria-pressed', dark); store.set('fin-mode', dark ? 'dark' : 'light'); };
 $('themeBtn').onclick = () => setTheme(!document.documentElement.classList.contains('dark'));
 document.querySelectorAll('[data-l]').forEach(b => b.onclick = () => { LANG = b.dataset.l; store.set('fin-lang', LANG); paint(); show(curView); });
 $('tabs').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (location.hash === '#' + b.dataset.v) show(b.dataset.v); else location.hash = b.dataset.v; window.scrollTo({top: 0}); };
 addEventListener('hashchange', () => { if (modal.classList.contains('on')) close(); show(location.hash.slice(1)); });
 let lastW = innerWidth, rt = 0;
 addEventListener('resize', () => { if (innerWidth === lastW) return; lastW = innerWidth; clearTimeout(rt); rt = setTimeout(() => { if (['timeline', 'graph', 'charts'].includes(curView)) D_[curView](); }, 150); });
-document.documentElement.classList.toggle('dark', store.get('fin-theme') === 'dark');
-curView = location.hash.slice(1) || 'overview';
+document.documentElement.classList.toggle('dark', store.get('fin-mode') === 'dark');
+curView = location.hash.slice(1) || store.get('fin-tab') || 'overview';
+if (!TABS.some(t => t[0] === curView)) curView = 'overview';
 paint(); show(curView);
