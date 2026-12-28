@@ -1,0 +1,63 @@
+# group|zh|en|zh def|en def
+货币|铸币税|Seigniorage|发行货币的收益。|The profit from issuing money.
+货币|法定货币|Fiat money|靠法律和信用而非金银支撑。|Money backed by law and trust, not metal.
+货币|金本位|Gold standard|货币按固定含金量兑换。|Currency convertible into a fixed weight of gold.
+货币|复本位|Bimetallism|金银同时作本位。|Both gold and silver as the standard.
+货币|劣币驱逐良币|Gresham's law|法定等值时，好币被收藏。|At a fixed rate, good coin is hoarded.
+货币|储备货币|Reserve currency|各国央行持有的主要货币。|A currency central banks hold.
+货币|汇率钉住|Currency peg|把汇率固定在另一货币上。|Fixing the rate to another currency.
+货币|不可能三角|Impossible trinity|固定汇率、资本自由、独立货币政策三者难兼得。|You cannot have a fixed rate, free capital and own policy at once.
+货币|广义货币M2|M2|现金加存款与货币基金。|Cash, deposits and money funds.
+央行|最后贷款人|Lender of last resort|恐慌时向有偿付能力者放款。|Lends to sound borrowers in a panic.
+央行|政策利率|Policy rate|央行直接控制的短期利率。|The short rate the central bank sets.
+央行|准备金|Reserves|银行存在央行的钱。|Banks' money at the central bank.
+央行|公开市场操作|Open market operations|买卖债券调节资金。|Buying and selling bonds to steer money.
+央行|量化宽松|Quantitative easing|大量买入资产压低长期利率。|Large asset purchases to lower long rates.
+央行|量化紧缩|Quantitative tightening|缩减资产负债表。|Shrinking the balance sheet.
+央行|前瞻指引|Forward guidance|提前沟通利率路径。|Saying where rates are likely to go.
+央行|通胀目标|Inflation target|公开承诺的通胀水平。|A stated inflation goal.
+央行|负利率|Negative rates|存款反而收费。|Charging for deposits.
+央行|泰勒规则|Taylor rule|按通胀与产出缺口推算利率。|A formula for rates from inflation and slack.
+经济|通货膨胀|Inflation|物价总体上涨。|A general rise in prices.
+经济|通货紧缩|Deflation|物价总体下跌。|A general fall in prices.
+经济|滞胀|Stagflation|停滞与通胀并存。|Weak growth with high inflation.
+经济|软着陆|Soft landing|降通胀而不衰退。|Cooling inflation without recession.
+经济|衰退|Recession|经济活动明显收缩。|A clear fall in activity.
+经济|CPI|CPI|消费者物价指数。|Consumer price index.
+经济|PCE|PCE|联储偏好的物价指标。|The Fed's preferred price gauge.
+市场|股票|Share|公司所有权份额。|A slice of ownership.
+市场|债券|Bond|可交易的借条。|A tradable IOU.
+市场|收益率|Yield|投资回报率。|Return on an investment.
+市场|收益率曲线|Yield curve|不同期限利率连线。|Rates across maturities.
+市场|倒挂|Inversion|短期利率高于长期，常早于衰退。|Short rates above long, often before recessions.
+市场|市盈率|P/E ratio|股价除以每股收益。|Price divided by earnings.
+市场|指数基金|Index fund|按指数持股，费用低。|Holds the whole index cheaply.
+市场|ETF|ETF|像股票一样交易的基金。|A fund traded like a share.
+市场|期货|Futures|约定将来买卖的标准合约。|A standard deal for later delivery.
+市场|期权|Option|有权而非义务买卖。|A right, not a duty, to trade.
+市场|掉期|Swap|交换现金流的合约。|An exchange of cash flows.
+市场|做空|Short selling|借来卖出，跌后买回。|Borrow, sell, buy back lower.
+市场|杠杆|Leverage|借钱放大盈亏。|Borrowing to magnify results.
+市场|保证金追缴|Margin call|抵押不足须补钱。|Top up collateral or be sold out.
+市场|牛市与熊市|Bull and bear|长期上涨与下跌。|Long rises and falls.
+银行|挤兑|Bank run|储户同时取款。|Everyone withdraws at once.
+银行|存款保险|Deposit insurance|银行倒闭时赔付存款。|Pays depositors if a bank fails.
+银行|资本充足率|Capital ratio|自有资本相对风险资产。|Own funds against risky assets.
+银行|流动性|Liquidity|快速变现的能力。|How fast something turns into cash.
+银行|偿付能力|Solvency|资产是否大于负债。|Whether assets exceed debts.
+银行|证券化|Securitisation|把贷款打包成证券。|Packaging loans into securities.
+银行|次贷|Subprime|给信用较差者的房贷。|Home loans to weaker borrowers.
+银行|回购|Repo|以债券抵押的隔夜借款。|Overnight borrowing against bonds.
+银行|影子银行|Shadow banking|银行体系外的信贷中介。|Lending outside banks.
+银行|大而不能倒|Too big to fail|倒闭会拖垮系统。|Failure would sink the system.
+银行|道德风险|Moral hazard|有人兜底就更敢冒险。|A safety net invites risk.
+财政|国债|Government debt|政府的借款。|What the state owes.
+财政|财政赤字|Deficit|支出超过收入。|Spending above income.
+财政|违约|Default|到期不还。|Failing to pay when due.
+财政|财政主导|Fiscal dominance|央行政策被政府债务牵制。|Debt ties the central bank's hands.
+伊斯兰金融|里巴|Riba|利息，在伊斯兰教法中被禁止。|Interest, forbidden in Islamic law.
+伊斯兰金融|苏库克|Sukuk|符合教法的“债券”。|Sharia-compliant bonds.
+伊斯兰金融|穆达拉巴|Mudarabah|出资与经营分成合伙。|Profit sharing between funder and manager.
+数字|稳定币|Stablecoin|锚定法币的代币。|A token pegged to a currency.
+数字|CBDC|CBDC|央行数字货币。|Central bank digital money.
+数字|区块链|Blockchain|分布式账本。|A shared ledger.

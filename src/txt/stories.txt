@@ -1,0 +1,15 @@
+# year|zh|en|zh|en
+33|皇帝借钱给市场|An emperor lends to the market|罗马信贷停摆时，提比略拨款通过银行无息放贷，市场很快恢复。|When Roman lending froze, Tiberius lent through banks without interest and calm returned.
+1600|阿姆斯特丹的账面钱|Book money in Amsterdam|商人发现账户里的钱比硬币更可靠，存款常以高于铸币的价格交易。|Merchants found book money safer than coin, and it often traded at a premium.
+1720|一家公司买下法国国债|A company takes France's debt|约翰·劳让股票、纸币与国债捆在一起，几个月内先暴富后崩盘。|John Law tied shares, notes and public debt together; riches turned to ruin within months.
+1815|滑铁卢与罗斯柴尔德传说|Waterloo and the Rothschild myth|流传说法称他们靠提前得知战果大赚，史学界认为此说夸大，并带有反犹色彩。|The tale of a fortune from early news is judged exaggerated by historians and carries antisemitic overtones.
+1869|总统与金价|The president and the gold price|古尔德试图拉拢白宫以操纵金价，政府突然抛金，市场崩溃。|Gould courted the White House to corner gold until the Treasury suddenly sold.
+1929|擦鞋童的股票建议|The shoeshine tip|据说约瑟夫·肯尼迪听到擦鞋童荐股后离场。故事广为流传，但难以证实。|Joseph Kennedy is said to have sold after a shoeshine boy's tip. Widely told, hard to prove.
+1936|轮胎上的通论|A book that changed policy|凯恩斯写信预言自己的书将改变世人思考经济的方式。|Keynes wrote that his book would change how the world thinks about economics.
+1971|周日晚间的电视讲话|A Sunday night broadcast|尼克松宣布暂停美元兑金，称是“暂时”，至今未恢复。|Nixon suspended gold conversion, temporarily he said. It never came back.
+1976|被嘲笑的指数基金|The mocked index fund|首只散户指数基金募资远低于目标，被称为“博格尔的蠢事”，后来成为主流。|The first retail index fund raised far less than hoped and was called Bogle's folly. It became the norm.
+1992|一天之内退出|Out in a day|英国一天内两次大幅加息仍守不住英镑，当晚退出汇率机制。|Britain raised rates sharply twice in a day and still left the exchange mechanism that night.
+1995|藏在88888账户里|Account 88888|里森用错误账户隐藏亏损，直到233年的银行倒下。|Nick Leeson hid losses in an error account until a 233-year-old bank fell.
+1998|吉隆坡的逆向选择|Kuala Lumpur goes its own way|当各国接受IMF方案时，马来西亚实行资本管制，效果至今仍有讨论。|While others took IMF programmes, Malaysia imposed capital controls. The verdict is still debated.
+2010|两个披萨|Two pizzas|有人用1万枚比特币买了两个披萨，是早期著名的实物交易。|Someone paid 10,000 bitcoins for two pizzas, a famous early purchase.
+2021|散户对抗做空机构|Small investors against the shorts|论坛用户抱团买入游戏驿站，股价暴涨，券商一度限制买入。|Forum users piled into GameStop; the price soared and some brokers limited buying.

@@ -1,0 +1,215 @@
+# year|cat|zh|zh desc|en|en desc|flag
+-2400|b|苏美尔利息记录|泥板上出现“利息”一词，原意与牲畜产仔有关。|Interest in Sumer|Tablets record interest; the word was linked to the offspring of livestock.
+-1000|m|西周贝币赏赐|青铜器铭文记载以贝赏赐，贝是身份与财富的记号。|Cowries as royal gifts|Zhou bronzes record gifts of cowries as marks of rank and wealth.|cn
+-550|m|克洛伊索斯金银币|吕底亚分别铸造纯金币和纯银币，成色由国家担保。|Croesus coinage|Lydia issues separate pure gold and silver coins backed by the state.
+-500|m|波斯大流克金币|波斯帝国发行统一金币，用于军饷和贸易。|Persian daric|The Persian Empire issues a standard gold coin for pay and trade.
+-450|b|雅典银行家|钱币兑换商在桌旁存款放贷，希腊语“银行”即“桌子”。|Athenian bankers|Money changers take deposits and lend; the Greek word for bank means table.
+-211|m|罗马第纳尔|罗马推出第纳尔银币，成为地中海通用货币数百年。|The denarius|Rome introduces the silver denarius, the Mediterranean's money for centuries.
+-175|m|汉文帝放铸|允许民间铸钱，邓通钱遍天下，后收回铸币权。|Private coinage in Han|Emperor Wen lets private mints operate; the state later takes coinage back.|cn
+-119|r|汉武帝盐铁与币制|盐铁专卖并整顿货币，国家财政权大增。|Han salt and iron monopolies|Monopolies and coinage reform strengthen the state's finances.|cn
+10|m|王莽币制改革|频繁改换货币种类，市场大乱。|Wang Mang's money reforms|Repeated currency changes throw markets into chaos.|cn
+64|m|尼禄减成色|第纳尔含银量下降，开启长期货币贬值。|Nero debases the coin|The denarius loses silver, starting a long debasement.
+301|r|戴克里先限价令|为压通胀规定最高价格，最终难以执行。|Diocletian's price edict|Maximum prices to fight inflation prove unenforceable.
+312|m|索利都斯金币|君士坦丁铸造的金币成色稳定约七百年。|The solidus|Constantine's gold coin keeps its weight for about 700 years.
+621|m|开元通宝|唐代确立以“两、钱”为单位的铜钱体系。|Kaiyuan tongbao|Tang sets the copper coin system that shapes East Asian money.|cn
+696|m|伊斯兰金银币改革|阿卜杜勒-马利克发行第纳尔和迪尔汗。|Islamic coin reform|Caliph Abd al-Malik issues the dinar and dirham.
+850|b|唐代柜坊|长安柜坊代客保管钱财，凭书帖支付，近似支票。|Tang deposit shops|Chang'an shops hold money and pay on written orders, like cheques.|cn
+960|b|宋代便钱务|官方办理异地汇兑。|Song remittance office|The state runs a long-distance transfer service.|cn
+1069|r|王安石青苗法|政府低息向农民放贷，引发长期争论。|Wang Anshi's green sprouts loans|State loans to farmers start a long political fight.|cn
+1157|b|威尼斯强制公债|城邦向富户借款并付息。|Venetian forced loans|The city borrows from the wealthy and pays interest.
+1179|r|教会禁高利贷|第三次拉特兰会议加重对放高利贷者的处罚。|Church ban on usury|The Third Lateran Council tightens penalties on usurers.
+1202|m|斐波那契《计算之书》|向欧洲商界推广阿拉伯数字和利息计算。|Liber Abaci|Fibonacci brings Hindu-Arabic numbers and interest sums to European trade.
+1252|m|佛罗伦萨弗罗林金币|成为欧洲贸易的标准金币。|The florin|Florence's gold coin becomes a European trade standard.
+1284|m|威尼斯杜卡特|成色稳定的金币流通五百年。|The ducat|Venice's gold coin circulates for five centuries.
+1294|m|波斯仿行纸钞|伊利汗国仿元钞发行“交钞”，市场拒收后废止。|Paper money in Persia|The Ilkhanate copies Yuan notes; traders refuse them and they are withdrawn.
+1311|s|香槟集市衰落|汇票结算中心转向意大利和低地城市。|Champagne fairs fade|Bill clearing moves to Italy and the Low Countries.
+1401|b|巴塞罗那公共银行|最早的市立存款银行之一。|Barcelona's public bank|One of the first city-run deposit banks.
+1407|b|热那亚圣乔治银行|管理公债，兼营银行业务数百年。|Bank of St George|Genoa's debt manager and bank lasts for centuries.
+1436|m|明代白银化起步|税赋逐步折银，白银成为主要货币。|Silver takes over in Ming China|Taxes are slowly turned into silver payments.|cn
+1472|b|锡耶纳牧山银行|世界上仍在营业的最古老银行。|Monte dei Paschi|Siena opens what is now the oldest operating bank.
+1511|m|葡萄牙占领马六甲|区域贸易货币秩序改变。|Portuguese take Melaka|The region's trade and money order shifts.|my
+1519|m|塔勒银币|波希米亚银币，“dollar”一词的来源。|The thaler|A Bohemian silver coin that gives us the word dollar.
+1531|s|安特卫普交易所|专为商人和票据建立的交易所大楼。|Antwerp bourse|A purpose-built exchange for merchants and bills.
+1557|c|西班牙王室违约|腓力二世停付债务，富格尔等银行受重创。|Spain defaults|Philip II suspends payments, hurting the Fugger bankers.
+1571|s|伦敦皇家交易所|格雷欣创办，伦敦金融城兴起。|Royal Exchange|Gresham founds it as the City of London rises.
+1581|r|张居正一条鞭法|赋役合并折银征收。|Single whip reform|Ming China merges taxes into silver payments.|cn
+1656|b|斯德哥尔摩银行|发行欧洲最早的银行券，超发后挤兑倒闭。|Stockholms Banco|Issues Europe's first banknotes, over-issues and fails.
+1672|c|英国国库止付|查理二世停付对金匠银行的欠款。|Stop of the Exchequer|Charles II freezes debts owed to goldsmith bankers.
+1688|s|《混乱中的混乱》|德拉维加描写阿姆斯特丹股市投机，最早的股市专著。|Confusion of Confusions|De la Vega describes Amsterdam speculation, the first stock market book.
+1696|m|英国大重铸|牛顿主持打击伪币、重铸银币。|The Great Recoinage|Newton helps recoin silver and pursue forgers.
+1717|m|牛顿定金价|金银比价高估黄金，英国实际走向金本位。|Newton's gold ratio|Overvaluing gold pushes Britain towards a gold standard.
+1751|r|英国发行统一公债|整合为永续“康索尔”公债，长期低息融资。|Consols|Britain merges debts into perpetual bonds, borrowing cheaply for decades.
+1762|b|巴林银行创立|后来的伦敦顶级商人银行。|Barings founded|It becomes a leading London merchant bank.
+1772|c|1772年信贷危机|苏格兰艾尔银行倒闭，波及欧洲。|Crisis of 1772|The Ayr Bank fails and the shock spreads across Europe.
+1775|m|大陆币|美国革命发行纸币，严重贬值，“不值一张大陆票”。|The Continental|Revolutionary paper money collapses: not worth a Continental.
+1776|m|《国富论》出版|亚当·斯密论货币、银行与市场。|The Wealth of Nations|Adam Smith writes on money, banks and markets.
+1781|b|北美银行|美国第一家特许银行。|Bank of North America|The first chartered US bank.
+1784|b|纽约银行与马萨诸塞银行|汉密尔顿参与创办纽约银行。|Early state banks|Hamilton helps found the Bank of New York.
+1791|b|第一合众国银行|特许20年，1811年国会未续期。|First Bank of the United States|Chartered for 20 years; Congress lets it lapse in 1811.
+1792|m|《铸币法》|确立美元，金银复本位。|Coinage Act|Creates the US dollar on a gold and silver standard.
+1797|m|英格兰银行停止兑金|战争期间银行券不可兑换，至1821年。|Bank Restriction|Notes stop converting to gold during war, until 1821.
+1803|s|路易斯安那购地融资|巴林与荷兰霍普银行为美国债券承销。|Louisiana Purchase finance|Barings and Hope place US bonds to fund the deal.
+1815|s|罗斯柴尔德跨国网络|五兄弟分驻欧洲金融中心。|The Rothschild network|Five brothers run houses across European capitals.
+1819|c|美国1819年恐慌|第二合众国银行收缩信贷，地价崩盘。|Panic of 1819|The Second Bank tightens and land prices crash.
+1825|c|英国1825年恐慌|拉美债券泡沫破裂，英格兰银行充当最后贷款人。|Panic of 1825|Latin American bonds collapse; the Bank of England lends in the panic.
+1832|r|杰克逊否决银行续期|否决第二合众国银行续期，“银行战争”。|Jackson's bank veto|He vetoes the Second Bank's renewal in the Bank War.
+1837|c|1837年恐慌|硬币流通令与英国收紧引发长期萧条。|Panic of 1837|The Specie Circular and British tightening bring a long slump.
+1840|m|鸦片战争与白银外流|白银外流冲击清朝财政与银钱比价。|Silver drain in Qing China|Silver outflow upsets Qing finances and the silver-copper rate.|cn
+1844|r|皮尔银行法|英格兰银行券发行须有黄金或政府证券支持。|Bank Charter Act|Bank of England notes must be backed by gold or government securities.
+1848|b|汇丰之前：东方银行进华|外资银行进入中国通商口岸。|Foreign banks reach China|Western banks open in Chinese treaty ports.|cn
+1849|m|加州淘金|黄金供应大增，推动国际金本位扩散。|California Gold Rush|New gold supply helps spread the gold standard.
+1850|s|路透社与电报行情|电报让价格当天跨城传播。|Telegraph prices|Telegraph spreads prices between cities the same day.
+1852|b|法国动产信贷银行|吸收公众资金投向铁路和工业。|Crédit Mobilier|Raises public money for railways and industry.
+1857|c|1857年恐慌|铁路泡沫和美国信托公司倒闭蔓延至欧洲。|Panic of 1857|Railway speculation and a US trust failure spread to Europe.
+1861|m|咸丰通胀|为应付太平天国军费发行大钱和钞票，严重贬值。|Xianfeng inflation|War finance with big coins and notes ends in heavy inflation.|cn
+1862|m|美国绿背纸币|内战期间发行不可兑换的美元纸币。|Greenbacks|The Union issues paper dollars not convertible to gold.
+1865|b|汇丰银行创立|在香港成立，成为亚洲贸易融资主力。|HSBC founded|Opens in Hong Kong to finance Asian trade.|cn
+1866|c|奥弗伦格尼倒闭|伦敦大贴现行倒闭引发恐慌。|Overend Gurney collapse|A great London discount house fails.
+1866|t|跨大西洋电缆|伦敦与纽约价格几乎实时联通。|Transatlantic cable|London and New York prices link almost instantly.
+1867|t|股票行情机|电报纸带实时打印股价。|Stock ticker|Prices print live on paper tape.
+1868|s|横滨与日本金融现代化|明治政府改革货币，1871年定日元。|Meiji money reform|Japan modernises money and adopts the yen in 1871.
+1869|c|黑色星期五金价操纵|古尔德囤积黄金，市场暴跌。|Black Friday gold corner|Jay Gould tries to corner gold.
+1870|b|德意志银行创立|全能银行模式代表。|Deutsche Bank founded|A model of the universal bank.
+1873|m|德美放弃银本位|各国转向金本位，白银长期下跌，冲击中国和印度。|Silver demonetised|Germany and the US turn to gold; silver slides, hurting China and India.|cn
+1879|m|美国恢复兑金|绿背纸币可按面值兑换黄金。|Resumption|Greenbacks become convertible into gold at par.
+1882|b|日本银行成立|日本的中央银行。|Bank of Japan|Japan's central bank opens.
+1884|s|道琼斯早期平均指数|查尔斯·道编制股价平均数。|Dow's first average|Charles Dow begins averaging stock prices.
+1890|c|巴林危机|阿根廷投资失利，英格兰银行组织救助。|Baring crisis|Argentine losses; the Bank of England organises a rescue.
+1890|r|《谢尔曼反托拉斯法》|限制垄断与托拉斯。|Sherman Antitrust Act|Limits monopolies and trusts.
+1893|c|1893年恐慌|铁路破产、黄金外流，失业高企。|Panic of 1893|Railway failures and gold loss bring mass unemployment.
+1896|m|黄金十字架演说|布赖恩主张自由铸银，落败。|Cross of Gold|Bryan campaigns for free silver and loses.
+1897|b|中国通商银行|中国人自办的第一家现代银行。|Imperial Bank of China|The first modern bank run by Chinese.|cn
+1900|m|美国金本位法|正式以黄金为本位。|Gold Standard Act|The US formally adopts gold.
+1900|t|巴舍利耶《投机理论》|用随机游走描述价格，量化金融开端。|Theory of Speculation|Bachelier models prices as random walks.
+1901|s|美国钢铁公司上市|摩根组建首个十亿美元公司。|US Steel|Morgan forms the first billion-dollar company.
+1901|m|庚子赔款|4.5亿两白银分期偿付，以税收作抵。|Boxer indemnity|450 million taels, secured on China's taxes.|cn
+1905|b|大清户部银行|后改大清银行，中央银行雏形。|Qing government bank|A forerunner of China's central bank.|cn
+1910|c|上海橡皮股票风潮|橡胶股票投机崩盘，钱庄倒闭。|Shanghai rubber crash|A rubber share bubble bursts and native banks fail.|cn
+1912|b|中国银行成立|由大清银行改组。|Bank of China|Reorganised from the Qing bank.|cn
+1912|r|普乔委员会|国会调查“货币托拉斯”。|Pujo Committee|Congress probes the money trust.
+1913|r|美国所得税|第16修正案后开征联邦所得税。|Federal income tax|Begins after the 16th Amendment.
+1914|f|12家联储银行开业|11月16日开始营业。|Reserve Banks open|The twelve banks open on 16 November.
+1914|s|纽交所停市四个月|一战爆发引发抛售。|NYSE closes|War selling shuts the exchange for four months.
+1917|s|自由公债|美国向公众发行战争债券。|Liberty Bonds|The US sells war bonds to the public.
+1920|c|1920–21通缩衰退|联储大幅加息后物价骤跌。|The 1920–21 depression|Sharp Fed tightening brings deep deflation.
+1922|f|公开市场操作被发现|联储各行买债影响利率，逐步制度化。|Open market operations|Reserve Banks learn that bond buying moves rates.
+1923|b|马来亚华人银行兴起|华商银行在新马扩张，后合并为华联、大华等。|Chinese banks in Malaya|Chinese-run banks grow; some later merge.|my
+1924|s|第一只开放式基金|马萨诸塞投资者信托。|First open-end fund|Massachusetts Investors Trust.
+1924|m|道威斯计划|美国贷款帮助德国支付赔款。|Dawes Plan|US loans help Germany pay reparations.
+1925|m|英国按旧平价回归金本位|丘吉尔决定，导致通缩。|Britain returns to gold|At the old parity, bringing deflation.
+1927|f|联储降息助英镑|后来被批助长股市投机。|1927 easing|Cuts to help sterling are later blamed for feeding speculation.
+1928|m|中央银行（国民政府）|在上海成立。|Central Bank of China|Opens in Shanghai.|cn
+1930|r|斯穆特-霍利关税法|高关税引发报复，贸易萎缩。|Smoot-Hawley Tariff|Retaliation shrinks world trade.
+1930|b|国际清算银行|处理赔款，后成央行合作平台。|Bank for International Settlements|Set up for reparations, then a central bank forum.
+1931|c|奥地利信贷银行倒闭|引发欧洲连锁危机。|Creditanstalt fails|A chain of European crises follows.
+1933|m|黄金收归国有|行政命令要求公众交出黄金。|Gold recall|An executive order makes the public hand in gold.
+1933|r|《格拉斯-斯蒂格尔法》|商业银行与投资银行分离，设FDIC。|Glass-Steagall|Splits commercial and investment banking; creates the FDIC.
+1933|m|中国废两改元|统一以银元记账。|China drops the tael|Accounts move to the silver dollar.|cn
+1934|m|美国收购白银法案|推高银价，中国白银外流。|Silver Purchase Act|US buying lifts silver and drains China.|cn
+1935|f|《1935年银行法》|确立理事会与FOMC现代架构。|Banking Act of 1935|Creates the modern Board and FOMC.
+1936|m|凯恩斯《通论》|主张用财政与货币政策对抗萧条。|The General Theory|Keynes argues for policy against slumps.
+1937|c|过早收紧与再衰退|提高准备金率和财政紧缩后经济回落。|The 1937 relapse|Higher reserve needs and budget cuts bring a new slump.
+1938|b|房利美成立|创造美国住房贷款二级市场。|Fannie Mae|Creates a secondary market for home loans.
+1940|r|《投资公司法》|规范共同基金。|Investment Company Act|Rules for mutual funds.
+1942|f|钉住国债收益率|联储为战争融资压低利率。|Yield peg|The Fed holds bond yields down to fund the war.
+1946|r|《就业法》|联邦政府承担促进就业的责任。|Employment Act|Government takes responsibility for jobs.
+1946|c|匈牙利超级通胀|史上最高通胀，物价约15小时翻倍。|Hungarian hyperinflation|The worst on record; prices double in about 15 hours.
+1947|b|IMF开始运作|为国际收支提供资金。|IMF starts operating|Lends for balance of payments.
+1948|m|人民币发行|12月1日中国人民银行成立并发行人民币。|Renminbi issued|The People's Bank of China forms on 1 December.|cn
+1948|m|德国马克改革|货币改革开启经济复苏。|Deutsche mark reform|Currency reform starts the recovery.
+1949|s|第一家对冲基金|琼斯用多空组合加杠杆。|First hedge fund|A. W. Jones pairs longs and shorts with leverage.
+1950|t|大来卡|最早的通用签账卡。|Diners Club|The first general charge card.
+1955|r|中国第二套人民币|1元兑旧币1万元。|New renminbi|One new yuan replaces 10,000 old.|cn
+1957|m|马来亚独立与货币|1959年成立中央银行。|Malayan independence|A central bank follows in 1959.|my
+1958|m|欧洲货币恢复自由兑换|布雷顿森林体系完全运转。|Convertibility returns|Bretton Woods works fully.
+1960|s|吉隆坡与新加坡股市组织|马来亚证券交易所成立。|Malayan Stock Exchange|Share trading is organised in Malaya.|my
+1960|c|特里芬难题|美元作世界货币与维持兑金存在矛盾。|Triffin dilemma|A world currency cannot also stay safely convertible.
+1963|s|欧洲债券市场|首笔欧洲美元债券在伦敦发行。|Eurobonds|The first Eurodollar bond in London.
+1964|s|有效市场假说成形|法玛等研究价格是否反映信息。|Efficient markets|Fama and others ask whether prices reflect information.
+1967|m|英镑贬值|马来西亚林吉特此前刚发行。|Sterling devalued|Soon after the Malaysian dollar is launched.|my
+1967|t|首台ATM|伦敦巴克莱银行。|First cash machine|At Barclays in London.
+1967|m|马来西亚元发行|6月12日发行本国货币。|Malaysian currency|National currency issued on 12 June.|my
+1969|m|特别提款权|IMF创设SDR储备资产。|Special Drawing Rights|The IMF creates a reserve asset.
+1971|s|纳斯达克开市|首个电子报价股市。|Nasdaq opens|The first electronic quotation market.
+1971|m|史密森协定|调整汇率平价，两年后瓦解。|Smithsonian Agreement|New parities last barely two years.
+1973|m|浮动汇率时代|主要货币放弃固定平价。|Floating rates|Major currencies give up fixed parities.
+1973|t|布莱克-舒尔斯公式|期权定价理论，同年CBOE开业。|Black-Scholes|Option pricing theory; CBOE opens the same year.
+1973|t|SWIFT成立|跨行报文网络，1977年启用。|SWIFT founded|The interbank messaging network, live in 1977.
+1973|s|吉隆坡与新加坡分市|吉隆坡证券交易所独立。|KL Stock Exchange|Kuala Lumpur's exchange separates from Singapore.|my
+1974|c|赫斯塔特银行倒闭|结算时差风险促成巴塞尔委员会。|Herstatt failure|Settlement risk leads to the Basel Committee.
+1975|s|美国取消固定佣金|“五一”放开经纪费，折扣券商兴起。|May Day deregulation|Fixed commissions end; discount brokers rise.
+1975|m|林吉特启用名称|马来西亚货币称Ringgit。|The ringgit|Malaysia adopts the name ringgit.|my
+1977|r|《联储改革法》双重使命|充分就业与物价稳定写入法律。|Dual mandate|Jobs and price stability written into law.
+1978|r|中国改革开放|金融体系开始重建。|Reform and opening|China starts rebuilding its finance system.|cn
+1979|m|欧洲货币体系|成员国货币相互盯住。|European Monetary System|Members link their exchange rates.
+1980|r|《货币控制法》|取消存款利率上限（分步）。|Monetary Control Act|Phases out deposit rate caps.
+1981|s|首宗货币互换|IBM与世界银行。|First big currency swap|IBM and the World Bank.
+1982|c|拉美债务危机|墨西哥宣布无力偿债。|Latin American debt crisis|Mexico says it cannot pay.
+1983|m|港元联系汇率|1美元兑7.8港元。|Hong Kong dollar peg|7.8 to the US dollar.|cn
+1983|r|马来西亚伊斯兰银行|首家伊斯兰银行开业。|Bank Islam Malaysia|Malaysia's first Islamic bank opens.|my
+1984|c|大陆伊利诺伊银行救助|“大而不能倒”一词流行。|Continental Illinois|Too big to fail enters the language.
+1985|c|马来西亚股市停市|Pan-El事件导致停市三天。|Pan-El crisis|Markets in KL and Singapore close for three days.|my
+1986|r|伦敦大爆炸|金融城放松管制、电子交易。|London Big Bang|Deregulation and screen trading.
+1986|c|储贷危机扩大|美国储蓄贷款机构大批倒闭。|Savings and loan crisis|Hundreds of US thrifts fail.
+1987|r|马来西亚银行改革|提高监管，应对80年代中期危机。|Malaysian banking reform|Supervision tightens after mid-1980s losses.|my
+1989|r|《金融机构改革复兴法》|清理储贷机构。|FIRREA|Cleans up the thrifts.
+1989|r|马来西亚《银行及金融机构法》|赋予国家银行更大监管权。|BAFIA 1989|Gives Bank Negara wider powers.|my
+1989|r|FATF成立|打击洗钱的国际标准。|FATF|Global anti-money-laundering standards.
+1990|s|上海深圳交易所|中国股市开市。|Shanghai and Shenzhen exchanges|China's stock markets open.|cn
+1990|s|首只ETF|多伦多推出指数参与单位。|First ETF|Toronto lists index units.
+1991|c|印度国际收支危机|抵押黄金后启动改革。|India's 1991 crisis|India pledges gold, then reforms.
+1992|c|黑色星期三|索罗斯做空，英镑退出汇率机制。|Black Wednesday|Sterling leaves the ERM under attack.
+1992|c|马来西亚国行外汇亏损|投机外汇造成巨亏。|Bank Negara forex losses|Currency speculation causes large losses.|my
+1993|s|SPY上市|美国首只ETF，跟踪标普500。|SPY launches|The first US ETF tracks the S&P 500.
+1993|f|联储公开调整决定|1994年起会后发表声明。|Fed starts announcing|From 1994 decisions are announced after meetings.
+1994|c|债市大屠杀|联储意外加息，全球债券暴跌。|The bond massacre|Surprise Fed rises hammer bonds worldwide.
+1994|m|人民币汇率并轨|官方与市场汇率统一。|China unifies exchange rates|Official and market rates merge.|cn
+1994|c|墨西哥比索危机|美国组织紧急贷款。|Tequila crisis|The US organises a rescue.
+1995|c|巴林银行倒闭|新加坡交易员里森巨亏。|Barings fails|A trader in Singapore loses more than the bank's capital.
+1996|f|“非理性繁荣”|格林斯潘提醒市场估值。|Irrational exuberance|Greenspan questions market values.
+1998|r|吉隆坡资本管制|林吉特固定在3.80兑1美元。|Malaysia capital controls|The ringgit is pegged at 3.80 per dollar.|my
+1998|c|俄罗斯违约|卢布贬值、债务违约。|Russia defaults|Rouble devaluation and default.
+1998|r|危机后重组机构|马来西亚设Danaharta、Danamodal。|Danaharta and Danamodal|Malaysia clears bad loans and recapitalises banks.|my
+1999|r|《格雷姆-里奇-比利雷法》|废除商业与投资银行分离。|Gramm-Leach-Bliley|Ends the split between commercial and investment banking.
+2000|r|《商品期货现代化法》|场外衍生品基本不受监管。|CFMA 2000|Leaves OTC derivatives largely unregulated.
+2001|r|中国加入世贸|金融业逐步开放。|China joins the WTO|Finance opens step by step.|cn
+2001|c|阿根廷违约|比索脱钩、存款冻结。|Argentina collapses|The peg breaks and deposits freeze.
+2002|r|《萨班斯-奥克斯利法》|安然、世通后加强会计与公司治理。|Sarbanes-Oxley|Tighter audit rules after Enron and WorldCom.
+2004|r|巴塞尔协议II|引入内部评级法。|Basel II|Lets big banks use internal risk models.
+2005|m|人民币汇改|放弃单一盯住美元。|Renminbi reform|China drops the pure dollar peg.|cn
+2005|m|林吉特脱钩|7月取消3.80固定汇率。|Ringgit unpegged|The 3.80 peg ends in July.|my
+2006|s|美国房价见顶|次贷风险开始暴露。|US house prices peak|Subprime risk starts to show.
+2007|c|北岩银行挤兑|英国百年来首次大型挤兑。|Northern Rock run|Britain's first big run in over a century.
+2008|c|贝尔斯登与雷曼|3月贝尔斯登被收购，9月雷曼破产。|Bear Stearns and Lehman|Bear is taken over in March; Lehman fails in September.
+2008|r|问题资产救助计划|国会批准7000亿美元。|TARP|Congress approves $700 billion.
+2008|r|中国四万亿刺激|大规模财政与信贷扩张。|China's stimulus|A four-trillion-yuan package.|cn
+2009|r|G20与金融稳定理事会|全球监管协调升级。|Financial Stability Board|G20 steps up coordination.
+2010|r|巴塞尔协议III|提高资本与流动性要求。|Basel III|Higher capital and liquidity rules.
+2010|c|闪电崩盘|道指盘中数分钟暴跌约1000点。|Flash crash|The Dow drops about 1,000 points in minutes.
+2012|f|2%通胀目标|联储正式公布。|2% target|The Fed states it formally.
+2012|c|LIBOR操纵丑闻|多家大行被罚。|LIBOR scandal|Big banks are fined for rigging the benchmark.
+2013|s|余额宝|货币基金进入手机支付时代。|Yu'e Bao|Money funds move onto phones in China.|cn
+2014|b|亚投行筹建|中国倡议的多边开发银行。|AIIB|A China-led development bank.|cn
+2014|c|Mt.Gox倒闭|最大比特币交易所丢币破产。|Mt. Gox fails|The biggest bitcoin exchange loses coins and collapses.
+2015|t|以太坊上线|可编程合约区块链。|Ethereum|A blockchain for programmable contracts.
+2015|f|联储首次加息离开零利率|12月加息25基点。|Lift-off|The first rise from zero, in December.
+2015|c|1MDB丑闻曝光|马来西亚主权基金巨额资金被挪用。|1MDB scandal|Billions are diverted from a Malaysian state fund.|my
+2016|c|英国脱欧公投|英镑单日大跌。|Brexit vote|Sterling falls sharply in a day.
+2016|m|人民币入SDR|成为IMF储备货币篮子成员。|Renminbi joins the SDR|It enters the IMF's reserve basket.|cn
+2017|f|缩表开始|联储停止部分到期再投资。|Balance sheet run-off|The Fed starts letting bonds mature.
+2019|c|回购市场利率飙升|9月隔夜利率一度约10%。|Repo spike|Overnight rates jump to around 10% in September.
+2019|t|LPR改革与数字人民币试点|贷款市场报价利率机制更新。|LPR reform and e-CNY pilots|New loan benchmark; digital yuan trials follow.|cn
+2020|c|负油价|4月WTI期货结算价为负。|Negative oil price|WTI futures settle below zero in April.
+2020|f|平均通胀目标制|8月联储修订框架。|Average inflation targeting|The Fed revises its framework.
+2021|s|游戏驿站逼空|散户借社交媒体挤压空头。|GameStop squeeze|Retail traders squeeze short sellers.
+2021|c|恒大违约|中国房地产债务危机。|Evergrande default|China's property debt crisis.|cn
+2022|c|FTX倒闭|大型加密交易所崩盘。|FTX collapses|A giant crypto exchange fails.
+2022|c|英国国债危机|减税预算冲击养老金LDI。|UK gilt crisis|A tax-cut budget hits pension strategies.
+2022|r|美元制裁与俄储备冻结|引发储备多元化讨论。|Russian reserves frozen|Sparks debate on reserve diversification.
+2023|r|马来西亚央行利率3.00%|5月调至3.00%。|OPR at 3.00%|Bank Negara moves to 3.00% in May.|my
+2023|t|生成式AI投资热|科技股和数据中心融资大增。|AI investment boom|Tech shares and data-centre financing surge.
+2024|c|日元套利平仓|8月日股单日大跌约12%。|Carry trade unwind|The Nikkei falls about 12% in a day in August.
+2024|f|联储开始降息|9月降50基点。|Fed cuts begin|A half-point cut in September.
+2025|m|美元走弱、金价飙升|央行购金持续。|Gold surge|Central banks keep buying as the dollar weakens.
+2025|r|GENIUS稳定币法|美国首部联邦稳定币法律。|GENIUS Act|The first US federal stablecoin law.
+2026|r|格林斯潘去世|6月22日，享年100岁。|Greenspan dies|On 22 June, aged 100.
