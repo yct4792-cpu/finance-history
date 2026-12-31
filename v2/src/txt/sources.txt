@@ -1,0 +1,35 @@
+# key|publisher|title|url|kind
+fred|Federal Reserve Bank of St. Louis (FRED)|Federal Funds Effective Rate, annual (RIFSPFFNA)|https://fred.stlouisfed.org/data/RIFSPFFNA|official data
+fomc1226|Federal Reserve Board|FOMC statement, 9 December 2026|https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm|official
+spdji|S&P Dow Jones Indices|Icons: The S&P 500 and The Dow|https://www.spglobal.com/spdji/en/index-literacy/the-sp-500-and-the-dow/|index provider
+shiller|DataHub / Robert Shiller|S&P 500 dataset notes|https://datahub.io/core/s-and-p-500|research dataset
+spx25|Yahoo Finance|Wall Street falls in light trading on the final day of 2025|https://finance.yahoo.com/news/asian-shares-trade-mixed-exchanges-022129270.html|press
+spx26|CEO Economy|NYSE market close, 30 December 2026|https://ceoeconomy.com/article/nyse-market-close-2026-12-30|press
+bnnb|BNN Bloomberg|Wall Street's losses mount in final stretch of 2026|https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/|press
+fh_act|Federal Reserve History|Federal Reserve Act Signed into Law|https://www.federalreservehistory.org/essays/federal-reserve-act-signed|central bank history
+fh_accord|Federal Reserve History|The Treasury-Fed Accord|https://www.federalreservehistory.org/essays/treasury-fed-accord|central bank history
+fh_1935|Federal Reserve History|Banking Act of 1935|https://www.federalreservehistory.org/essays/banking-act-of-1935|central bank history
+fh_gold|Federal Reserve History|Nixon Ends Convertibility of US Dollars to Gold|https://www.federalreservehistory.org/essays/gold-convertibility-ends|central bank history
+fh_infl|Federal Reserve History|The Great Inflation|https://www.federalreservehistory.org/essays/great-inflation|central bank history
+fh_hol|Federal Reserve History|Bank Holiday of 1933|https://www.federalreservehistory.org/essays/bank-holiday-of-1933|central bank history
+fh_1929|Federal Reserve History|Stock Market Crash of 1929|https://www.federalreservehistory.org/essays/stock-market-crash-of-1929|central bank history
+fh_1987|Federal Reserve History|Stock Market Crash of 1987|https://www.federalreservehistory.org/essays/stock-market-crash-of-1987|central bank history
+fh_1907|Federal Reserve History|The Panic of 1907|https://www.federalreservehistory.org/essays/panic-of-1907|central bank history
+fh_gr|Federal Reserve History|The Great Recession and Its Aftermath (J. Weinberg)|https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath|central bank history
+fh_sub|Federal Reserve History|Subprime Mortgage Crisis (J. Duca)|https://www.federalreservehistory.org/essays/subprime-mortgage-crisis|central bank history
+fh_afc|Federal Reserve History|Asian Financial Crisis (M. Carson, J. Clark)|https://www.federalreservehistory.org/essays/asian-financial-crisis|central bank history
+fed_aig|Federal Reserve Board|Press release on AIG lending, 16 September 2008|https://www.federalreserve.gov/newsevents/pressreleases/other20080916a.htm|official
+sec_rpf|US SEC|SEC charges operators of Reserve Primary Fund|https://www.sec.gov/newsroom/press-releases/2009-104-sec-charges-operators-reserve-primary-fund-fraud|official
+fed_svb|Federal Reserve Board|Review of supervision of Silicon Valley Bank: evolution of SVB|https://www.federalreserve.gov/publications/2023-April-SVB-Evolution-of-Silicon-Valley-Bank.htm|official
+bnm_dg|Bank Negara Malaysia|Deputy Governor's speech: managing the Asian financial crisis (Nov 1998)|https://www.bnm.gov.my/-/deputy-governor-s-speech-at-the-international-conference-on-managing-the-asian-financial-crisis-lessons-challenges-|central bank
+bnm_ctl|Bank Negara Malaysia|Measures to Regain Monetary Independence (1 Sep 1998)|https://www.bnm.gov.my/news-publications/all-news/measures-to-regain-monetary-independence/|official
+bnm_float|Bank Negara Malaysia|Malaysia adopts a managed float for the ringgit|https://www.bnm.gov.my/-/malaysia-adopts-a-managed-float-for-the-ringgit-exchange-rate|official
+bnm_gov|Bank Negara Malaysia|Past Governors|https://www.bnm.gov.my/about-us/governor/past-governors/|official
+bnm_opr|Bank Negara Malaysia|OPR decisions|https://www.bnm.gov.my/monetary-stability/opr-decisions|official
+dosm|Department of Statistics Malaysia|Analysis of annual Consumer Price Index 2025|https://www.dosm.gov.my/portal-main/release-content/analysis-of-annual-consumer-price-index-malaysia-2025|official data
+wb|World Bank (via datasets/inflation)|Consumer price inflation, annual %|https://github.com/datasets/inflation|official data mirror
+nikkei|Nippon.com|Nikkei sets first record high since 1989|https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html|press
+mm1mdb|Malay Mail|Najib's 1MDB trial: from first charge to High Court sentence|https://www.malaymail.com/news/malaysia/2025/12/27/najibs-1mdb-trial-from-first-charge-to-final-high-court-sentence/203366|press
+gutzy|Gutzy Asia|Najib seeks to delay jail term and fine until appeals end (25 Sep 2026)|https://gutzy.asia/2026/09/25/malaysia-s-najib-razak-seeks-to-delay-15-year-jail-term-and-rm-11-38-billion-1-mdb-fine-until-appeals-end|press
+nber|NBER|US Business Cycle Expansions and Contractions|https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions|research body
+gold|DataHub / World Bank|Gold prices dataset notes|https://github.com/datasets/gold-prices|official data mirror

@@ -1,0 +1,13 @@
+# year|zh|en|zh cause|en cause|zh what|en what|zh response|en response|zh lesson|en lesson
+33|罗马信贷危机|Roman credit crunch|集中催收与强制购地规定。|Loans called in under old land rules.|放贷停摆，地价暴跌。|Lending froze and land prices fell.|皇帝提供无息贷款。|The emperor lent interest-free.|恐慌时需要有人放款。|Someone must lend in a panic.
+1340|意大利银行倒闭|Florentine bank failures|向君主大额放贷。|Huge loans to monarchs.|巴尔迪、佩鲁齐倒闭。|Bardi and Peruzzi failed.|债权人分摊损失。|Creditors shared losses.|贷给主权者也会赔。|Sovereigns can default too.
+1637|郁金香狂热|Tulip mania|稀有球茎合约投机。|Speculation in bulb contracts.|价格骤然崩落。|Prices collapsed.|合同多以少量比例了结。|Contracts settled for a fraction.|传说常比史实夸张。|The legend outgrew the facts.
+1825|英国1825年恐慌|Panic of 1825|拉美债券热。|A Latin American bond craze.|多家乡村银行倒闭。|Many country banks failed.|英格兰银行大量放款。|The Bank of England lent freely.|最后贷款人原则成形。|Last-resort lending takes shape.
+1893|1893年恐慌|Panic of 1893|铁路过度扩张与黄金外流。|Overbuilt railways and gold loss.|大批企业倒闭、失业。|Firms failed and jobless rose.|废除购银法，向摩根借黄金。|Silver buying ended; Morgan supplied gold.|没有央行的代价。|The cost of having no central bank.
+1923|德国恶性通胀|German hyperinflation|赔款、占领与印钞融资。|Reparations, occupation and printing.|马克几乎归零。|The mark became worthless.|发行地租马克，道威斯计划。|The Rentenmark and the Dawes Plan.|财政印钞会毁掉货币。|Printing to fund deficits destroys money.
+1948|金圆券崩溃|Gold yuan collapse|内战军费与发行失控。|Civil-war spending and runaway issue.|数月内贬值无数倍。|Lost almost all value in months.|政权更替后发行人民币。|Replaced by the renminbi.|货币信用来自财政纪律。|Money rests on fiscal discipline.
+1982|拉美债务危机|Latin American debt crisis|石油美元放贷与美国高利率。|Petrodollar lending and high US rates.|墨西哥等无力偿还。|Mexico and others could not pay.|展期、紧缩、布雷迪债券。|Rescheduling, austerity, Brady bonds.|外币债务风险大。|Foreign-currency debt is dangerous.
+1990|日本资产泡沫|Japan's bubble|低利率与土地抵押放贷。|Cheap money and land-backed loans.|股市地价长期下跌。|Shares and land fell for years.|注资、零利率、QE。|Capital injections, zero rates, QE.|坏账拖延会拖垮十年。|Delay on bad loans costs a decade.
+1994|墨西哥比索危机|Tequila crisis|短期美元债与钉住汇率。|Short dollar debt and a peg.|比索暴跌。|The peso crashed.|美国与IMF援助。|US and IMF rescue.|短债错配危险。|Short-term mismatch is risky.
+1998|长期资本管理公司|LTCM|极高杠杆的套利交易。|Extreme leverage on small spreads.|俄罗斯违约后巨亏。|Huge losses after Russia's default.|纽约联储组织银行接手。|The New York Fed organised a private rescue.|模型不等于现实。|Models are not reality.
+2022|加密货币崩盘|Crypto crash|高杠杆与缺乏监管。|Leverage and thin oversight.|Terra、FTX相继倒下。|Terra and then FTX fell.|执法与新立法。|Enforcement and new law.|新技术也逃不过挤兑。|New tech still has runs.

@@ -1,0 +1,2 @@
+// V2.0 Professional: its own storage namespace, cache name and file list
+window.CONFIG = {"version": "2.0", "label": "V2.0 Professional", "ns": "fhv2:", "cache": "fhv2", "files": ["index.html", "styles.css", "config.js", "data.js", "data-series.js", "lib/us-map.js", "app.js", "pro.js", "trust.js", "boot.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable.png", "apple-touch-icon.png", "audit-register.json"]};

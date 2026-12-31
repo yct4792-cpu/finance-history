@@ -1,0 +1,15 @@
+# start|end|zh China finance then|en
+-3000|-221|先秦：贝币、布币、刀币，各国钱制不一|Pre-Qin: cowries, spade and knife money, many local systems
+-221|220|秦汉：半两与五铢铜钱，盐铁专卖|Qin and Han: banliang and wuzhu coins, salt and iron monopolies
+220|618|魏晋南北朝至隋：币制混乱，绢帛也当钱用|Three Kingdoms to Sui: broken coinage, silk used as money
+618|960|唐五代：开元通宝、飞钱、柜坊|Tang and Five Dynasties: Kaiyuan coins, flying money, deposit shops
+960|1279|宋：交子、会子，铜钱大量外流|Song: jiaozi and huizi notes, copper coins flow abroad
+1279|1368|元：中统钞全国流通，末年恶性通胀|Yuan: paper notes nationwide, then runaway inflation
+1368|1644|明：宝钞失败，白银成为主币，一条鞭法|Ming: paper fails, silver takes over, single whip tax
+1644|1840|清前期：银两与铜钱并用，票号兴起|Early Qing: silver taels and copper cash, Shanxi remittance banks
+1840|1912|晚清：赔款与外债、外资银行、钱庄与现代银行|Late Qing: indemnities, foreign loans and banks, native and modern banks
+1912|1949|民国：银元、废两改元、法币、金圆券崩溃|Republic: silver dollars, fabi notes, the gold yuan collapse
+1949|1978|新中国计划经济：人民银行“大一统”|Planned economy: one bank does almost everything
+1978|2001|改革开放：专业银行分设、股市开市、汇率并轨|Reform: specialist banks, stock markets, unified exchange rate
+2001|2015|入世后：银行上市、四万亿、移动支付|After WTO: bank listings, the stimulus, mobile payments
+2015|2030|新时期：股汇震荡、去杠杆、房地产调整、数字人民币|Recent years: market turmoil, deleveraging, property slump, e-CNY
