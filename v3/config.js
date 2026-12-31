@@ -1,0 +1,2 @@
+// V3.0 Premium: its own storage namespace, cache name and file list
+window.CONFIG = {"version": "3.0", "label": "V3.0 Premium", "ns": "fhv3:", "cache": "fhv3", "files": ["index.html", "styles.css", "config.js", "data.js", "data-series.js", "lib/echarts.min.js", "calc.js", "content25.js", "content3.js", "lib/us-map.js", "app.js", "pro.js", "trust.js", "lab.js", "premium.js", "boot.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable.png", "apple-touch-icon.png", "audit-register.json"]};

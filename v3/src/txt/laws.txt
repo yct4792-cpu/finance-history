@@ -1,0 +1,53 @@
+# kind(l law/c case/a accord)|year|zh|en|zh desc|en desc
+a|1694|英格兰银行特许状|Bank of England charter|私人认购股本贷款给政府，换取银行特权。|Subscribers lend to government in return for banking rights.
+l|1720|《泡沫法》|Bubble Act|限制未经特许的股份公司。|Limited companies formed without a charter.
+l|1791|第一银行特许法|First Bank charter|20年特许，引发合宪性辩论。|A 20-year charter that sparked a constitutional fight.
+l|1792|《铸币法》|Coinage Act|定义美元与铸币厂。|Defines the dollar and sets up the Mint.
+c|1819|麦卡洛诉马里兰|McCulloch v. Maryland|确认国会可设国家银行，州不得征税。|Congress may charter a national bank; states may not tax it.
+l|1844|《银行特许法》|Bank Charter Act|限制银行券发行，英格兰银行逐步垄断。|Limits note issue and moves it to the Bank of England.
+l|1863|《国民银行法》|National Banking Act|联邦特许银行与统一银行券。|Federal bank charters and a uniform note.
+c|1871|法币案|Legal Tender Cases|最高法院认可纸币的法偿地位。|The Supreme Court upholds paper money as legal tender.
+l|1900|《金本位法》|Gold Standard Act|美元以黄金定义。|The dollar is defined in gold.
+l|1913|《联邦储备法》|Federal Reserve Act|12月23日签署，建立联储。|Signed 23 December, creating the Fed.
+l|1927|《麦克法登法》|McFadden Act|限制跨州设分行，并使联储特许永久化。|Limits interstate branching; makes Reserve Bank charters permanent.
+l|1932|《格拉斯-斯蒂格尔法》(1932)|Glass-Steagall Act of 1932|扩大联储可接受的抵押品。|Widens collateral the Fed can lend against.
+l|1933|《紧急银行法》|Emergency Banking Act|银行假期后有序重开。|Orderly reopening after the bank holiday.
+l|1933|《银行法》(格拉斯-斯蒂格尔)|Banking Act of 1933|分业经营、存款保险。|Separates banking; deposit insurance.
+l|1933|《证券法》|Securities Act|发行证券须披露信息。|Issuers must disclose.
+l|1934|《黄金储备法》|Gold Reserve Act|黄金归财政部，金价调为35美元。|Gold goes to the Treasury at $35.
+l|1934|《证券交易法》|Securities Exchange Act|成立SEC。|Creates the SEC.
+l|1935|《银行法》|Banking Act of 1935|确立理事会与FOMC。|Creates the Board and FOMC.
+a|1944|布雷顿森林协定|Bretton Woods Agreement|建立IMF与世界银行。|Creates the IMF and World Bank.
+l|1946|《就业法》|Employment Act|促进最大就业。|Commits government to jobs.
+a|1951|财政部-联储协议|Treasury-Fed Accord|结束利率钉住。|Ends the yield peg.
+l|1956|《银行控股公司法》|Bank Holding Company Act|规范控股公司。|Regulates holding companies.
+l|1958|《马来亚中央银行条例》|Central Bank of Malaya Ordinance|国行法律基础。|Legal base for the central bank.
+l|1968|《诚实借贷法》|Truth in Lending Act|贷款成本须清楚披露。|Loan costs must be disclosed.
+l|1970|《银行保密法》|Bank Secrecy Act|反洗钱记录与报告。|Records and reports against money laundering.
+l|1974|《雇员退休收入保障法》|ERISA|养老金规则，推动机构投资。|Pension rules that grew institutional investing.
+l|1974|《平等信贷机会法》|Equal Credit Opportunity Act|禁止信贷歧视。|Bans discrimination in credit.
+l|1977|《联储改革法》|Federal Reserve Reform Act|写入物价稳定与就业目标。|Writes in price and job goals.
+l|1977|《社区再投资法》|Community Reinvestment Act|要求银行服务所在社区。|Banks must serve their communities.
+l|1978|《汉弗莱-霍金斯法》|Humphrey-Hawkins Act|联储主席每半年向国会报告。|Semi-annual testimony to Congress.
+l|1980|《货币控制法》|Monetary Control Act|逐步取消利率上限。|Phases out rate ceilings.
+l|1982|《加恩-圣杰曼法》|Garn-St Germain Act|放松储贷机构限制。|Loosens thrift rules.
+a|1985|广场协议|Plaza Accord|五国联合让美元贬值。|Five powers push the dollar down.
+a|1987|卢浮宫协议|Louvre Accord|稳定美元。|Stabilise the dollar.
+a|1988|巴塞尔协议I|Basel I|银行资本充足率8%。|An 8% capital ratio.
+a|1992|《马斯特里赫特条约》|Maastricht Treaty|确立欧元路线图。|Road map to the euro.
+l|1994|《里格尔-尼尔法》|Riegle-Neal Act|放开跨州银行。|Allows interstate banking.
+l|1995|《中国人民银行法》|PBOC Law|确立央行地位。|Sets the central bank's role.
+l|1999|《金融现代化法》|Gramm-Leach-Bliley Act|取消分业限制。|Ends the separation.
+l|2000|《商品期货现代化法》|Commodity Futures Modernization Act|场外衍生品豁免。|Exempts OTC derivatives.
+l|2002|《萨班斯-奥克斯利法》|Sarbanes-Oxley Act|审计与高管责任。|Audit and executive accountability.
+l|2008|《紧急经济稳定法》|Emergency Economic Stabilization Act|授权TARP。|Authorises TARP.
+l|2009|《马来西亚中央银行法》|Central Bank of Malaysia Act 2009|更新国行职权。|Updates Bank Negara's powers.
+l|2010|《多德-弗兰克法》|Dodd-Frank Act|系统风险监管、沃尔克规则、CFPB。|Systemic oversight, the Volcker Rule, the CFPB.
+a|2010|巴塞尔协议III|Basel III|更高资本与流动性。|More capital and liquidity.
+l|2012|《JOBS法》|JOBS Act|便利小公司融资与众筹。|Eases fundraising and crowdfunding.
+l|2013|马来西亚《金融服务法》|Financial Services Act 2013|统一银行保险监管框架。|One framework for banks and insurers.
+l|2018|《经济增长、监管松绑法》|Economic Growth and Regulatory Relief Act|提高系统重要银行门槛。|Raises the threshold for tighter rules.
+l|2020|《CARES法》|CARES Act|疫情纾困并支持联储工具。|Pandemic relief and backing for Fed facilities.
+a|2021|全球最低税协议|Global minimum tax deal|跨国企业至少15%税率。|At least 15% on multinationals.
+c|2024|CFPB资金合宪案|CFPB v. Community Financial Services|最高法院认定CFPB经费方式合宪。|The Court upholds the CFPB's funding.
+l|2025|《GENIUS稳定币法》|GENIUS Act|稳定币须有足额储备。|Stablecoins need full reserves.

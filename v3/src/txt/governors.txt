@@ -1,0 +1,44 @@
+# bank|zh|en|from|to
+my|威尔科克|W. H. Wilcock|1959|1962
+my|依斯迈阿里|Ismail Mohamed Ali|1962|1980
+my|阿卜杜勒阿兹|Abdul Aziz Taha|1980|1985
+my|贾法胡申|Jaffar Hussein|1985|1994
+my|阿末东|Ahmad Mohd Don|1994|1998
+my|阿里阿布哈山|Ali Abul Hassan|1998|2000
+my|洁蒂|Zeti Akhtar Aziz|2000|2016
+my|莫哈末依布拉欣|Muhammad bin Ibrahim|2016|2018
+my|诺珊霞|Nor Shamsiah Mohd Yunus|2018|2023
+my|阿都拉锡|Abdul Rasheed Ghaffour|2023|_
+cn|南汉宸|Nan Hanchen|1949|1954
+cn|曹菊如|Cao Juru|1954|1964
+cn|胡立教|Hu Lijiao|1964|1973
+cn|陈希愈|Chen Xiyu|1973|1978
+cn|李葆华|Li Baohua|1978|1982
+cn|吕培俭|Lü Peijian|1982|1985
+cn|陈慕华|Chen Muhua|1985|1988
+cn|李贵鲜|Li Guixian|1988|1993
+cn|朱镕基|Zhu Rongji|1993|1995
+cn|戴相龙|Dai Xianglong|1995|2002
+cn|周小川|Zhou Xiaochuan|2002|2018
+cn|易纲|Yi Gang|2018|2023
+cn|潘功胜|Pan Gongsheng|2023|_
+uk|蒙塔古·诺曼|Montagu Norman|1920|1944
+uk|卡托|Lord Catto|1944|1949
+uk|科博尔德|Cameron Cobbold|1949|1961
+uk|克罗默|Lord Cromer|1961|1966
+uk|奥布赖恩|Leslie O'Brien|1966|1973
+uk|理查森|Gordon Richardson|1973|1983
+uk|利-彭伯顿|Robin Leigh-Pemberton|1983|1993
+uk|乔治|Eddie George|1993|2003
+uk|金|Mervyn King|2003|2013
+uk|卡尼|Mark Carney|2013|2020
+uk|贝利|Andrew Bailey|2020|_
+eu|杜伊森贝赫|Wim Duisenberg|1998|2003
+eu|特里谢|Jean-Claude Trichet|2003|2011
+eu|德拉吉|Mario Draghi|2011|2019
+eu|拉加德|Christine Lagarde|2019|_
+jp|速水优|Masaru Hayami|1998|2003
+jp|福井俊彦|Toshihiko Fukui|2003|2008
+jp|白川方明|Masaaki Shirakawa|2008|2013
+jp|黑田东彦|Haruhiko Kuroda|2013|2023
+jp|植田和男|Kazuo Ueda|2023|_

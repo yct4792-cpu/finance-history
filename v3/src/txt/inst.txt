@@ -1,0 +1,49 @@
+# kind(cb/ex/reg/intl/bank)|founded|zh|en|zh city|en city|zh desc|en desc
+cb|1668|瑞典央行|Sveriges Riksbank|斯德哥尔摩|Stockholm|现存最老的央行。|The oldest central bank still running.
+cb|1694|英格兰银行|Bank of England|伦敦|London|最后贷款人做法的典范，1997年获利率独立。|Model lender of last resort; rate independence in 1997.
+cb|1800|法兰西银行|Banque de France|巴黎|Paris|拿破仑时期创立。|Founded under Napoleon.
+cb|1882|日本银行|Bank of Japan|东京|Tokyo|长期超低利率的代表。|Home of long ultra-low rates.
+cb|1913|美国联邦储备系统|Federal Reserve System|华盛顿|Washington|理事会加12家地区银行。|A Board and twelve Reserve Banks.
+cb|1935|印度储备银行|Reserve Bank of India|孟买|Mumbai|印度央行。|India's central bank.
+cb|1948|中国人民银行|People's Bank of China|北京|Beijing|1984年起专司央行职能。|A pure central bank since 1984.
+cb|1957|德意志联邦银行|Deutsche Bundesbank|法兰克福|Frankfurt|以抗通胀著称。|Known for fighting inflation.
+cb|1959|马来西亚国家银行|Bank Negara Malaysia|吉隆坡|Kuala Lumpur|货币政策与金融监管。|Monetary policy and supervision.
+cb|1971|新加坡金融管理局|Monetary Authority of Singapore|新加坡|Singapore|以汇率为主要政策工具。|Steers mainly by the exchange rate.
+cb|1998|欧洲中央银行|European Central Bank|法兰克福|Frankfurt|欧元区货币政策。|Sets policy for the euro area.
+cb|1993|香港金融管理局|Hong Kong Monetary Authority|香港|Hong Kong|维持联系汇率。|Keeps the peg.
+ex|1602|阿姆斯特丹交易所|Amsterdam exchange|阿姆斯特丹|Amsterdam|最早交易公司股票。|First to trade company shares.
+ex|1792|纽约证券交易所|New York Stock Exchange|纽约|New York|源于梧桐树协议。|Grew from the Buttonwood Agreement.
+ex|1801|伦敦证券交易所|London Stock Exchange|伦敦|London|正式组织于1801年。|Formally organised in 1801.
+ex|1848|芝加哥期货交易所|Chicago Board of Trade|芝加哥|Chicago|现代期货市场起点。|Start of modern futures.
+ex|1878|东京证券交易所|Tokyo Stock Exchange|东京|Tokyo|日本主要股市。|Japan's main market.
+ex|1891|香港股票交易|Hong Kong exchange|香港|Hong Kong|今港交所前身之一。|A forerunner of HKEX.
+ex|1971|纳斯达克|Nasdaq|纽约|New York|电子交易与科技股。|Electronic trading and tech shares.
+ex|1973|芝加哥期权交易所|Chicago Board Options Exchange|芝加哥|Chicago|场内期权。|Listed options.
+ex|1976|马来西亚交易所前身|Bursa Malaysia (predecessor)|吉隆坡|Kuala Lumpur|2004年改称Bursa Malaysia。|Renamed Bursa Malaysia in 2004.
+ex|1990|上海证券交易所|Shanghai Stock Exchange|上海|Shanghai|中国大陆主板。|Mainland China's main board.
+reg|1863|美国货币监理署|Office of the Comptroller of the Currency|华盛顿|Washington|监管国民银行。|Supervises national banks.
+reg|1933|联邦存款保险公司|FDIC|华盛顿|Washington|存款保险与问题银行处置。|Insures deposits and resolves failed banks.
+reg|1934|美国证券交易委员会|SEC|华盛顿|Washington|证券市场监管。|Securities regulator.
+reg|1974|商品期货交易委员会|CFTC|华盛顿|Washington|期货与衍生品。|Futures and derivatives.
+reg|2011|消费者金融保护局|CFPB|华盛顿|Washington|保护金融消费者。|Protects consumers.
+reg|1993|马来西亚证券监督委员会|Securities Commission Malaysia|吉隆坡|Kuala Lumpur|资本市场监管。|Capital market regulator.
+reg|1992|中国证监会|China Securities Regulatory Commission|北京|Beijing|证券监管。|Securities regulator.
+reg|2013|英国金融行为监管局|Financial Conduct Authority|伦敦|London|行为监管。|Conduct regulator.
+intl|1930|国际清算银行|Bank for International Settlements|巴塞尔|Basel|央行的银行。|The central banks' bank.
+intl|1944|国际货币基金组织|International Monetary Fund|华盛顿|Washington|危机贷款与监督。|Crisis lending and surveillance.
+intl|1944|世界银行|World Bank|华盛顿|Washington|长期发展贷款。|Long-term development lending.
+intl|1966|亚洲开发银行|Asian Development Bank|马尼拉|Manila|亚洲发展融资。|Development finance for Asia.
+intl|1974|巴塞尔银行监管委员会|Basel Committee|巴塞尔|Basel|银行监管标准。|Bank standards.
+intl|1989|反洗钱金融行动特别工作组|FATF|巴黎|Paris|反洗钱标准。|Anti-laundering standards.
+intl|2009|金融稳定理事会|Financial Stability Board|巴塞尔|Basel|全球系统风险协调。|Coordinates on system risk.
+intl|2016|亚洲基础设施投资银行|AIIB|北京|Beijing|基础设施融资。|Infrastructure finance.
+bank|1472|西雅那牧山银行|Monte dei Paschi di Siena|锡耶纳|Siena|现存最老银行。|The oldest bank still open.
+bank|1762|巴林银行|Barings|伦敦|London|1995年倒闭。|Failed in 1995.
+bank|1799|曼哈顿公司(摩根大通前身)|JPMorgan Chase (from 1799)|纽约|New York|美国资产最大的银行。|The largest US bank by assets.
+bank|1865|汇丰|HSBC|香港/伦敦|Hong Kong / London|贸易金融起家。|Born in trade finance.
+bank|1869|高盛|Goldman Sachs|纽约|New York|投行代表。|A leading investment bank.
+bank|1935|摩根士丹利|Morgan Stanley|纽约|New York|分业后从摩根分出。|Split from Morgan after 1933.
+bank|1960|马来亚银行|Maybank|吉隆坡|Kuala Lumpur|马来西亚最大银行。|Malaysia's largest bank.
+bank|1975|先锋集团|Vanguard|宾州|Pennsylvania|指数基金巨头。|Index fund giant.
+bank|1984|中国工商银行|ICBC|北京|Beijing|资产规模全球最大。|The world's largest by assets.
+bank|1988|贝莱德|BlackRock|纽约|New York|全球最大资产管理公司。|The largest asset manager.
