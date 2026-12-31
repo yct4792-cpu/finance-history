@@ -1,0 +1,89 @@
+# cat|zh|en|born|died|zh note|en note
+t|汉谟拉比|Hammurabi|-1810|-1750|巴比伦国王，法典规定利率上限与债务救济。|King of Babylon; his code caps interest and gives debt relief.
+r|克洛伊索斯|Croesus|-595|-546|吕底亚国王，发行纯金与纯银币。|King of Lydia who issued pure gold and silver coins.
+r|桑弘羊|Sang Hongyang|-152|-80|汉代理财家，推行盐铁专卖与均输平准。|Han finance minister behind state monopolies and price stabilising.
+r|王安石|Wang Anshi|1021|1086|北宋改革家，青苗法由国家放贷。|Song reformer whose green sprouts law put the state into lending.
+i|斐波那契|Fibonacci|1170|1250|把阿拉伯数字与利息算法带给欧洲商人。|Brought Hindu-Arabic sums to European merchants.
+b|科西莫·美第奇|Cosimo de' Medici|1389|1464|把美第奇银行推向鼎盛。|Led the Medici Bank at its height.
+i|帕乔利|Luca Pacioli|1447|1517|出版复式记账法。|Published double-entry bookkeeping.
+b|雅各布·富格尔|Jakob Fugger|1459|1525|向皇帝和王室放贷的矿业银行家。|Mining banker who lent to emperors and kings.
+r|格雷欣|Thomas Gresham|1519|1579|“劣币驱逐良币”以他命名。|Gresham's law, bad money drives out good, bears his name.
+r|张居正|Zhang Juzheng|1525|1582|推行一条鞭法，赋税折银。|Turned taxes into silver with the single whip reform.
+i|约翰·劳|John Law|1671|1729|在法国推行纸币与公司股票，酿成密西西比泡沫。|His paper money and company scheme ended in the Mississippi bubble.
+r|牛顿|Isaac Newton|1643|1727|任铸币局长；也在南海泡沫中亏损。|Master of the Mint; also lost money in the South Sea bubble.
+i|亚当·斯密|Adam Smith|1723|1790|《国富论》系统解释市场、货币与银行。|The Wealth of Nations explains markets, money and banks.
+r|汉密尔顿|Alexander Hamilton|1755|1804|首任美国财政部长，建立公债与银行体系。|First US Treasury secretary; built public credit and a bank.
+r|杰克逊|Andrew Jackson|1767|1845|否决第二合众国银行。|Ended the Second Bank of the United States.
+i|李嘉图|David Ricardo|1772|1823|交易员出身的经济学家，论货币与比较优势。|Trader turned economist, on money and comparative advantage.
+b|内森·罗斯柴尔德|Nathan Rothschild|1777|1836|伦敦分支掌门，为政府发债。|Headed the London house and placed government loans.
+r|罗伯特·皮尔|Robert Peel|1788|1850|1844年银行法与恢复兑金。|Behind the return to gold and the 1844 Bank Charter Act.
+i|白芝浩|Walter Bagehot|1826|1877|《伦巴第街》提出最后贷款人原则。|Lombard Street sets out the lender of last resort.
+b|胡雪岩|Hu Xueyan|1823|1885|清末钱庄巨商，囤丝失败破产。|Late Qing banker who went broke cornering silk.
+b|J.P.摩根|J. P. Morgan|1837|1913|1907年组织私人救市。|Organised the private rescue of 1907.
+b|雅各布·希夫|Jacob Schiff|1847|1920|库恩·洛布掌门，铁路融资大家。|Headed Kuhn Loeb, a great railway financier.
+r|保罗·沃伯格|Paul Warburg|1868|1932|联储设计者之一。|A key architect of the Fed.
+r|奥尔德里奇|Nelson Aldrich|1841|1915|主持货币委员会与杰基尔岛会议。|Led the Monetary Commission and the Jekyll Island meeting.
+r|卡特·格拉斯|Carter Glass|1858|1946|《联储法》与《格拉斯-斯蒂格尔法》推手。|Sponsor of the Federal Reserve Act and Glass-Steagall.
+r|本杰明·斯特朗|Benjamin Strong|1872|1928|纽约联储首任行长，1920年代实际掌舵。|First New York Fed president, the system's leader in the 1920s.
+i|欧文·费雪|Irving Fisher|1867|1947|货币数量论与债务通缩理论。|Quantity theory and debt-deflation.
+i|查尔斯·道|Charles Dow|1851|1902|创道琼斯指数和《华尔街日报》。|Created the Dow and co-founded The Wall Street Journal.
+i|巴舍利耶|Louis Bachelier|1870|1946|用数学描述价格随机波动。|Modelled random price moves.
+m|利弗莫尔|Jesse Livermore|1877|1940|传奇投机者。|Legendary speculator.
+i|凯恩斯|John Maynard Keynes|1883|1946|宏观经济学与布雷顿森林谈判。|Macroeconomics and Bretton Woods talks.
+i|熊彼特|Joseph Schumpeter|1883|1950|创新、信贷与“创造性破坏”。|Innovation, credit and creative destruction.
+i|哈耶克|Friedrich Hayek|1899|1992|批评信贷扩张与计划，主张货币竞争。|Critic of credit booms and planning; argued for competing money.
+m|格雷厄姆|Benjamin Graham|1894|1976|价值投资与证券分析。|Value investing and security analysis.
+r|怀特|Harry Dexter White|1892|1948|布雷顿森林美方设计者。|US designer of Bretton Woods.
+r|摩根索|Henry Morgenthau Jr|1891|1967|罗斯福的财政部长，战争融资。|Roosevelt's Treasury secretary and war financier.
+r|约瑟夫·肯尼迪|Joseph P. Kennedy|1888|1969|首任SEC主席。|First chairman of the SEC.
+r|佩科拉|Ferdinand Pecora|1882|1971|听证揭露华尔街弊端。|His hearings exposed Wall Street abuses.
+r|沙赫特|Hjalmar Schacht|1877|1970|终结德国恶性通胀。|Ended Germany's hyperinflation.
+r|宋子文|T. V. Soong|1894|1971|民国财政部长，推动中央银行与废两改元。|Finance minister of the Republic; built its central bank.
+r|孔祥熙|H. H. Kung|1880|1967|推行法币改革。|Introduced the fabi currency.
+r|南汉宸|Nan Hanchen|1895|1967|中国人民银行首任行长。|First head of the People's Bank of China.
+i|米尔顿·弗里德曼|Milton Friedman|1912|2006|货币主义，认为联储加剧大萧条。|Monetarism; blamed the Fed for deepening the Depression.
+i|安娜·施瓦茨|Anna Schwartz|1915|2012|与弗里德曼合著《美国货币史》。|Co-wrote A Monetary History of the United States.
+i|马科维茨|Harry Markowitz|1927|2023|现代投资组合理论。|Modern portfolio theory.
+i|夏普|William Sharpe|1934|_|资本资产定价模型与夏普比率。|CAPM and the Sharpe ratio.
+i|法玛|Eugene Fama|1939|_|有效市场假说。|Efficient market hypothesis.
+i|席勒|Robert Shiller|1946|_|研究非理性繁荣与长期估值。|Irrational exuberance and long-run valuation.
+i|明斯基|Hyman Minsky|1919|1996|稳定孕育不稳定。|Stability breeds instability.
+i|金德尔伯格|Charles Kindleberger|1910|2003|《疯狂、惊恐和崩溃》。|Manias, Panics, and Crashes.
+i|特里芬|Robert Triffin|1911|1993|指出美元体系的内在矛盾。|Spotted the flaw in the dollar system.
+i|蒙代尔|Robert Mundell|1932|2021|不可能三角与最优货币区。|The impossible trinity and currency areas.
+m|约翰·博格尔|John Bogle|1929|2019|先锋集团，让指数基金走向大众。|Vanguard; brought index funds to everyone.
+m|沃伦·巴菲特|Warren Buffett|1930|_|伯克希尔的长期价值投资。|Long-term value investing at Berkshire.
+m|查理·芒格|Charlie Munger|1924|2023|巴菲特的搭档。|Buffett's partner.
+m|索罗斯|George Soros|1930|_|1992年做空英镑；反身性理论。|Shorted sterling in 1992; reflexivity.
+m|彼得·林奇|Peter Lynch|1944|_|富达麦哲伦基金经理。|Ran Fidelity's Magellan Fund.
+m|西蒙斯|Jim Simons|1938|2024|量化投资先驱。|Pioneer of quantitative investing.
+m|达利欧|Ray Dalio|1949|_|桥水与债务周期研究。|Bridgewater and debt cycles.
+m|米尔肯|Michael Milken|1946|_|垃圾债市场；后因证券违法服刑。|Built the junk bond market; later jailed for securities offences.
+b|沃尔特·瑞斯顿|Walter Wriston|1919|2005|花旗掌门，推动大额存单与全球化。|Citibank leader, negotiable CDs and global banking.
+b|杰米·戴蒙|Jamie Dimon|1956|_|摩根大通CEO。|Chief of JPMorgan Chase.
+b|拉里·芬克|Larry Fink|1952|_|贝莱德创办人。|Founder of BlackRock.
+r|依斯迈阿里|Ismail Mohd Ali|1918|1998|马来西亚国家银行首位本地行长。|First Malaysian governor of Bank Negara.|
+r|贾法胡申|Jaffar Hussein|1931|1998|国行行长，任内外汇亏损后辞职。|Bank Negara governor who resigned after forex losses.
+r|马哈迪|Mahathir Mohamad|1925|_|1998年推行资本管制与固定汇率。|Imposed capital controls and the peg in 1998.
+r|洁蒂|Zeti Akhtar Aziz|1947|_|马来西亚国行首位女行长，任内稳定金融体系。|First woman governor of Bank Negara.
+r|莫哈末依布拉欣|Muhammad bin Ibrahim|1960|_|2016至2018年任国行行长。|Bank Negara governor, 2016–2018.
+r|吴庆瑞|Goh Keng Swee|1918|2010|设计新加坡金融管理局与亚洲美元市场。|Architect of Singapore's monetary authority.
+r|朱镕基|Zhu Rongji|1928|_|兼任央行行长整顿金融。|Ran the central bank while cleaning up finance.
+r|周小川|Zhou Xiaochuan|1948|_|任职15年，推动汇率与利率改革。|Fifteen years as governor; currency and rate reform.
+r|易纲|Yi Gang|1958|_|2018至2023年行长。|Governor, 2018–2023.
+r|潘功胜|Pan Gongsheng|1963|_|2023年起任中国人民银行行长。|PBOC governor from 2023.
+r|杜伊森贝赫|Wim Duisenberg|1935|2005|欧洲央行首任行长。|First ECB president.
+r|特里谢|Jean-Claude Trichet|1942|_|危机时期欧央行行长。|ECB president in the crisis.
+r|德拉吉|Mario Draghi|1947|_|“不惜一切代价”保欧元。|Whatever it takes to save the euro.
+r|拉加德|Christine Lagarde|1956|_|曾领导IMF与欧央行。|Led the IMF and then the ECB.
+r|黑田东彦|Haruhiko Kuroda|1944|_|大规模宽松与负利率。|Massive easing and negative rates.
+r|植田和男|Kazuo Ueda|1951|_|结束日本负利率。|Ended Japan's negative rates.
+r|马克·卡尼|Mark Carney|1965|_|加拿大与英国央行行长，后任加拿大总理。|Governor in Canada and Britain, later Canada's prime minister.
+r|保尔森|Henry Paulson|1946|_|危机时财政部长。|Treasury secretary in the crisis.
+r|盖特纳|Timothy Geithner|1961|_|纽约联储行长、财政部长。|New York Fed president, then Treasury secretary.
+r|希拉·贝尔|Sheila Bair|1954|_|危机时FDIC主席。|FDIC chair in the crisis.
+r|贝森特|Scott Bessent|1962|_|2025年起美国财政部长。|US Treasury secretary from 2025.
+t|中本聪|Satoshi Nakamoto|?|?|比特币设计者的化名。|The pen name behind bitcoin.
+t|布特林|Vitalik Buterin|1994|_|以太坊创始人。|Founder of Ethereum.
+t|马云|Jack Ma|1964|_|支付宝与蚂蚁金服。|Alipay and Ant.
+t|马斯克|Elon Musk|1971|_|早期共同创办PayPal前身。|Co-founded a forerunner of PayPal.

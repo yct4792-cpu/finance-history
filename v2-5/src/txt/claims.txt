@@ -1,0 +1,42 @@
+# id|article refs (e=event title contains, r=chair en, c=crisis zh, k=topic)|status|claim zh|claim en|sources|observation date|note
+C001|k:ffr|verified|2024年联邦基金有效利率年均值为5.14%。|The effective federal funds rate averaged 5.14% in 2024.|fred|2024|Annual average of daily figures.
+C002|k:ffr|verified|2025年联邦基金有效利率年均值为4.21%。|The effective federal funds rate averaged 4.21% in 2025.|fred|2025|
+C003|r:Kevin Warsh,k:fed|verified|2026年12月9日FOMC以12比0加息25个基点，目标区间4.00%–4.25%。|On 9 December 2026 the FOMC voted 12-0 to raise the target range by 0.25 point to 4.00-4.25%.|fomc1226|2026-12-09|A policy target range, not the effective rate.
+C004|k:sp|verified|现代标普500指数于1957年3月4日推出。|The modern S&P 500 launched on 4 March 1957.|spdji|1957-03-04|
+C005|k:sp|verified|其前身包括1923年周度编制的233股指数和1926年起每日编制的90股综合指数。|Its predecessors were a weekly 233-stock index (1923) and a daily 90-stock composite (1926).|spdji|1926|
+C006|k:sp|verified|长期股价序列是日收盘价的月平均值，最新一个月为单日数值。|The long equity series is a monthly average of daily closes; the latest month is a single day.|shiller|2026-12|So December values are not year-end closes.
+C007|k:sp|crosschecked|标普500于2025年12月31日收于6,845.50点，全年上涨16.4%。|The S&P 500 closed at 6,845.50 on 31 December 2025, up 16.4% in the year.|spx25,shiller|2025-12-31|Consistent with the December 2025 monthly average of 6,853.
+C008|k:sp|crosschecked|2026年12月30日标普500收于7,331.44点，年内价格涨幅7.10%（最后一个交易日尚未收盘）。|On 30 December 2026 the S&P 500 closed at 7,331.44, a 7.10% price gain so far in 2026 (the last session had not closed).|spx26,bnnb|2026-12-30|One source gives the level; the day's 0.8% fall is confirmed by a second.
+C009|e:联邦储备法,k:fed|verified|威尔逊总统于1913年12月23日签署《联邦储备法》。|President Wilson signed the Federal Reserve Act on 23 December 1913.|fh_act|1913-12-23|
+C010|k:fed|verified|1910年11月，银行家与财政部官员在杰基尔岛秘密起草方案。|In November 1910 bankers and officials met secretly on Jekyll Island to draft a plan.|fh_act|1910-11|
+C011|e:协议,e:收益率,r:Thomas B. McCabe|verified|1942年起联储钉住国债利率；1951年3月4日财政部与联储发表协议声明结束钉住。|The Fed pegged Treasury yields from 1942; the Treasury-Fed Accord of 4 March 1951 ended the peg.|fh_accord|1951-03-04|
+C012|e:1935,r:Marriner S. Eccles|verified|《1935年银行法》于8月23日签署，理事会改为现名，FOMC中理事占多数。|The Banking Act of 1935, signed on 23 August, renamed the Board and gave governors a majority on the FOMC.|fh_1935|1935-08-23|
+C013|e:尼克松,e:黄金窗口|verified|1971年8月15日尼克松宣布暂停美元兑换黄金。|On 15 August 1971 Nixon closed the gold window.|fh_gold|1971-08-15|
+C014|r:Paul A. Volcker,e:沃尔克,c:大通胀|verified|1979年10月FOMC改以准备金增长为操作目标；美国CPI同比于1980年3月见顶，接近15%。|In October 1979 the FOMC moved to targeting reserves; CPI inflation peaked near 15% in March 1980.|fh_infl|1980-03|
+C015|e:挤兑,e:新政,c:大萧条|verified|1933年3月6日全国银行假期开始；3月9日通过《紧急银行法》；约4,000家银行再未重开。|A national bank holiday began on 6 March 1933; the Emergency Banking Act passed on 9 March; about 4,000 banks never reopened.|fh_hol|1933-03|
+C016|e:华尔街崩盘,c:大萧条|verified|道指1929年9月3日见顶381.17点，1932年7月8日见底41.22点（约跌89%），1954年11月23日才收复高点。|The Dow peaked at 381.17 on 3 September 1929, bottomed at 41.22 on 8 July 1932 (down about 89%) and regained the peak on 23 November 1954.|fh_1929|1954-11-23|Price index, not total return.
+C017|e:黑色星期一,c:黑色星期一|verified|1987年10月19日道指单日下跌22.6%（508点）。|On 19 October 1987 the Dow fell 22.6% (508 points).|fh_1987|1987-10-19|
+C018|e:1907,c:1907|verified|1907年10月22日尼克博克信托停业，活期拆借利率一度升至100%。|Knickerbocker Trust suspended on 22 October 1907; the call money rate reached 100%.|fh_1907|1907-10|
+C019|c:全球金融危机,k:gfc|verified|美国房价1998至2006年上涨一倍多，2007年一季度至2011年二季度全国下跌超过五分之一。|US house prices more than doubled 1998-2006 and fell by over a fifth nationally from 2007 to 2011.|fh_gr|2011-06|
+C020|c:全球金融危机,e:全球金融危机,k:gfc|verified|衰退始于2007年12月、止于2009年6月，实际GDP峰谷下跌4.3%，失业率升至10%。|The recession ran from December 2007 to June 2009; GDP fell 4.3% peak to trough and unemployment reached 10%.|fh_gr,nber|2009-06|
+C021|e:零利率,r:Ben S. Bernanke|verified|2008年底联邦基金目标降至0–0.25%，11月起开始大规模资产购买。|The target range reached 0-0.25% by end-2008; large-scale asset purchases began in November 2008.|fh_gr|2008-12|
+C022|e:雷曼,k:gfc|verified|2008年9月16日联储授权向AIG提供最高850亿美元贷款，政府获79.9%股权。|On 16 September 2008 the Fed authorised up to $85 billion for AIG; the government took a 79.9% equity interest.|fed_aig|2008-09-16|
+C023|k:gfc|verified|2008年9月16日，持有7.85亿美元雷曼债券的Reserve Primary基金净值跌破1美元。|The Reserve Primary Fund, holding $785 million of Lehman paper, broke the buck on 16 September 2008.|sec_rpf|2008-09-16|
+C024|k:gfc|verified|2007年4月，次贷大户New Century申请破产。|New Century Financial, a leading subprime lender, filed for bankruptcy in April 2007.|fh_sub|2007-04|
+C025|c:亚洲金融危机,e:亚洲金融危机,k:afc|verified|1997年7月2日泰铢贬值，危机爆发。|Thailand devalued the baht on 2 July 1997.|fh_afc|1997-07-02|
+C026|k:afc|verified|国际社会为泰国、印尼、韩国筹集约1,180亿美元贷款。|About $118 billion in loans was mobilised for Thailand, Indonesia and South Korea.|fh_afc|1998|
+C027|k:afc|verified|1997年12月24日纽约联储召集会议，美国银行同意对韩国短期贷款展期。|On 24 December 1997 the New York Fed hosted the meeting at which US banks agreed to roll over Korean loans.|fh_afc|1997-12-24|
+C028|k:afc,c:亚洲金融危机|verified|1997年7月14日马来西亚国行放手让令吉贬值，而非大幅加息。|On 14 July 1997 Bank Negara let the ringgit fall rather than raise rates sharply.|bnm_dg|1997-07-14|
+C029|e:资本管制,k:afc|verified|1998年9月1日实施外汇管制，9月2日令吉固定在1美元兑3.80（8月底为4.22）。|Exchange controls began on 1 September 1998; on 2 September the ringgit was fixed at RM3.80 per dollar (RM4.22 at end-August).|bnm_dg,bnm_ctl|1998-09-02|
+C030|k:afc|verified|危机前马来西亚经常账赤字1995年占GNP 10%、1996年5%；银行不良贷款率3.6%。|Malaysia's current account deficit was 10% of GNP in 1995 and 5% in 1996; bank non-performing loans were 3.6%.|bnm_dg|1996|
+C031|e:林吉特脱钩,e:汇改|verified|2005年7月21日马来西亚结束固定汇率，改行有管理浮动。|On 21 July 2005 Malaysia ended the peg and adopted a managed float.|bnm_float|2005-07-21|
+C032|k:bnm|verified|国行历任总裁任期与官网一致。|Bank Negara governors' terms match the Bank's own list.|bnm_gov|2023|
+C033|k:opr|verified|马来西亚隔夜政策利率为2.75%（2026年11月5日决定）。|Malaysia's Overnight Policy Rate is 2.75% (decision of 5 November 2026).|bnm_opr|2026-11-05|
+C034|k:mycpi|crosschecked|马来西亚2025年通胀约1.4%。|Malaysian consumer inflation was about 1.4% in 2025.|dosm,wb|2025|DOSM 1.4%; World Bank 1.38%.
+C035|e:硅谷银行,c:通胀与银行|verified|硅谷银行于2023年3月10日关闭；3月9日流出逾400亿美元，约94%存款未受保险。|SVB was closed on 10 March 2023; over $40 billion left on 9 March and about 94% of deposits were uninsured.|fed_svb|2023-03-10|
+C036|e:日本泡沫,k:japan|verified|日经指数1989年12月29日收于38,915.87点，直到2024年2月22日才超越。|The Nikkei closed at 38,915.87 on 29 December 1989 and did not pass it until 22 February 2024.|nikkei|2024-02-22|
+C037|e:1MDB,k:1mdb|crosschecked|高等法院2025年12月26日裁定纳吉25项1MDB控罪成立，判监15年并罚款约114亿令吉；上诉进行中。|On 26 December 2025 the High Court convicted Najib on 25 1MDB charges (15 years, about RM11.4 billion fine); an appeal is pending.|mm1mdb,gutzy|2026-09-25|A High Court conviction under appeal is not final.
+C038|k:1mdb|crosschecked|SRC案定罪经联邦法院维持（2022年）；2024年赦免局将刑期由12年减为6年。|The SRC conviction was upheld by the Federal Court in 2022; in 2024 the Pardons Board cut the term from 12 to 6 years.|mm1mdb,gutzy|2024-01|
+C039|k:1mdb|pending|2026年9月国家元首批准其以居家服刑方式服完SRC刑期。|In September 2026 a conditional pardon allowing house arrest for the rest of the SRC term was reported.|gutzy|2026-09-18|Single press source; needs an official confirmation.
+C040|k:gold|crosschecked|金价月均值2026年2月首次突破5,000美元。|The monthly average gold price first passed $5,000 in February 2026.|gold|2026-02|
+C041|k:recession|verified|NBER认定1857年以来34次美国衰退的起止月份。|NBER dates 34 US recessions since 1857.|nber|2020-04|

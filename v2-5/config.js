@@ -1,0 +1,2 @@
+// V2.5 Interactive: its own storage namespace, cache name and file list
+window.CONFIG = {"version": "2.5", "label": "V2.5 Interactive", "ns": "fhv25:", "cache": "fhv25", "files": ["index.html", "styles.css", "config.js", "data.js", "data-series.js", "lib/echarts.min.js", "calc.js", "content25.js", "lib/us-map.js", "app.js", "pro.js", "trust.js", "lab.js", "boot.js", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable.png", "apple-touch-icon.png", "audit-register.json"]};

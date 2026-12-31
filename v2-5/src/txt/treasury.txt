@@ -1,0 +1,80 @@
+# zh|en|from|to|president zh
+汉密尔顿|Alexander Hamilton|1789|1795|华盛顿
+沃尔科特|Oliver Wolcott Jr.|1795|1800|华盛顿、亚当斯
+德克斯特|Samuel Dexter|1801|1801|亚当斯
+加勒廷|Albert Gallatin|1801|1814|杰斐逊、麦迪逊
+坎贝尔|George W. Campbell|1814|1814|麦迪逊
+达拉斯|Alexander J. Dallas|1814|1816|麦迪逊
+克劳福德|William H. Crawford|1816|1825|麦迪逊、门罗
+拉什|Richard Rush|1825|1829|昆西·亚当斯
+英厄姆|Samuel D. Ingham|1829|1831|杰克逊
+麦克莱恩|Louis McLane|1831|1833|杰克逊
+杜安|William J. Duane|1833|1833|杰克逊
+坦尼|Roger B. Taney|1833|1834|杰克逊
+伍德伯里|Levi Woodbury|1834|1841|杰克逊、范布伦
+尤因|Thomas Ewing|1841|1841|哈里森、泰勒
+福沃德|Walter Forward|1841|1843|泰勒
+斯宾塞|John C. Spencer|1843|1844|泰勒
+比布|George M. Bibb|1844|1845|泰勒
+沃克|Robert J. Walker|1845|1849|波尔克
+梅雷迪思|William M. Meredith|1849|1850|泰勒
+科温|Thomas Corwin|1850|1853|菲尔莫尔
+格思里|James Guthrie|1853|1857|皮尔斯
+科布|Howell Cobb|1857|1860|布坎南
+菲利普·托马斯|Philip F. Thomas|1860|1861|布坎南
+迪克斯|John A. Dix|1861|1861|布坎南
+蔡斯|Salmon P. Chase|1861|1864|林肯
+费森登|William P. Fessenden|1864|1865|林肯
+麦卡洛克|Hugh McCulloch|1865|1869|林肯、约翰逊
+鲍特韦尔|George S. Boutwell|1869|1873|格兰特
+理查森|William A. Richardson|1873|1874|格兰特
+布里斯托|Benjamin Bristow|1874|1876|格兰特
+莫里尔|Lot M. Morrill|1876|1877|格兰特
+约翰·谢尔曼|John Sherman|1877|1881|海斯
+温德姆|William Windom|1881|1881|加菲尔德
+福尔杰|Charles J. Folger|1881|1884|阿瑟
+格雷沙姆|Walter Q. Gresham|1884|1884|阿瑟
+麦卡洛克(再任)|Hugh McCulloch|1884|1885|阿瑟
+曼宁|Daniel Manning|1885|1887|克利夫兰
+费尔柴尔德|Charles S. Fairchild|1887|1889|克利夫兰
+温德姆(再任)|William Windom|1889|1891|哈里森
+福斯特|Charles Foster|1891|1893|哈里森
+卡莱尔|John G. Carlisle|1893|1897|克利夫兰
+盖奇|Lyman J. Gage|1897|1902|麦金莱、罗斯福
+肖|Leslie M. Shaw|1902|1907|西奥多·罗斯福
+科特柳|George B. Cortelyou|1907|1909|西奥多·罗斯福
+麦克维|Franklin MacVeagh|1909|1913|塔夫脱
+麦卡杜|William G. McAdoo|1913|1918|威尔逊
+格拉斯|Carter Glass|1918|1920|威尔逊
+休斯顿|David F. Houston|1920|1921|威尔逊
+梅隆|Andrew Mellon|1921|1932|哈丁、柯立芝、胡佛
+米尔斯|Ogden L. Mills|1932|1933|胡佛
+伍丁|William H. Woodin|1933|1933|富兰克林·罗斯福
+摩根索|Henry Morgenthau Jr.|1934|1945|罗斯福
+文森|Fred M. Vinson|1945|1946|杜鲁门
+斯奈德|John W. Snyder|1946|1953|杜鲁门
+汉弗莱|George M. Humphrey|1953|1957|艾森豪威尔
+安德森|Robert B. Anderson|1957|1961|艾森豪威尔
+狄龙|C. Douglas Dillon|1961|1965|肯尼迪、约翰逊
+福勒|Henry H. Fowler|1965|1968|约翰逊
+巴尔|Joseph W. Barr|1968|1969|约翰逊
+肯尼迪|David M. Kennedy|1969|1971|尼克松
+康纳利|John Connally|1971|1972|尼克松
+舒尔茨|George Shultz|1972|1974|尼克松
+西蒙|William E. Simon|1974|1977|尼克松、福特
+布卢门撒尔|W. Michael Blumenthal|1977|1979|卡特
+米勒|G. William Miller|1979|1981|卡特
+里甘|Donald Regan|1981|1985|里根
+贝克|James Baker|1985|1988|里根
+布雷迪|Nicholas Brady|1988|1993|里根、老布什
+本特森|Lloyd Bentsen|1993|1994|克林顿
+鲁宾|Robert Rubin|1995|1999|克林顿
+萨默斯|Lawrence Summers|1999|2001|克林顿
+奥尼尔|Paul O'Neill|2001|2002|小布什
+斯诺|John Snow|2003|2006|小布什
+保尔森|Henry Paulson|2006|2009|小布什
+盖特纳|Timothy Geithner|2009|2013|奥巴马
+雅各布·卢|Jacob Lew|2013|2017|奥巴马
+姆努钦|Steven Mnuchin|2017|2021|特朗普
+耶伦|Janet Yellen|2021|2025|拜登
+贝森特|Scott Bessent|2025|_|特朗普

@@ -1,0 +1,1609 @@
+{
+ "version": "V2.5",
+ "coverage": "2026-12-30",
+ "findings": [
+  {
+   "id": "A01",
+   "severity": "high",
+   "area": "data",
+   "zh": "“标普500 1871–2026”把1957年前的重建数据当作标普500。",
+   "en": "The \"S&P 500 1871-2026\" chart presented pre-1957 reconstructed data as the S&P 500.",
+   "status": "fixed",
+   "fix": "Series split and labelled: Cowles reconstruction, S&P composite, S&P 500 (C004-C006)."
+  },
+  {
+   "id": "A02",
+   "severity": "high",
+   "area": "data",
+   "zh": "图表声称取每年最后一个数值，实际股价是月均值、联邦基金利率是年均值、金价是年均值。",
+   "en": "Charts claimed to use the last value of each year; equity values were monthly averages, fed funds and gold were annual averages.",
+   "status": "fixed",
+   "fix": "Each series now states its aggregation; fed funds replaced with the FRED annual table."
+  },
+  {
+   "id": "A03",
+   "severity": "high",
+   "area": "data",
+   "zh": "210位“人物和官员”重复计算同一人及多次任职。",
+   "en": "The \"210 people and officials\" count added three lists and counted the same people more than once.",
+   "status": "fixed",
+   "fix": "Canonical people with stable IDs and separate appointment records."
+  },
+  {
+   "id": "A04",
+   "severity": "high",
+   "area": "editorial",
+   "zh": "内容没有逐条核实，也没有来源标注。",
+   "en": "Claims had no individual verification or source attribution.",
+   "status": "partial",
+   "fix": "Claim register added; only listed claims are marked verified or cross-checked; all else shows Pending."
+  },
+  {
+   "id": "A05",
+   "severity": "medium",
+   "area": "data",
+   "zh": "“2026年标普约涨7%”与6853.03、7405.98两个数值看似矛盾。",
+   "en": "The \"about +7%\" 2026 remark did not reconcile with 6,853.03 and 7,405.98.",
+   "status": "fixed",
+   "fix": "Those are a December average and a single day; the official price change to 30 Dec 2026 is 7.10% (C007, C008)."
+  },
+  {
+   "id": "A06",
+   "severity": "medium",
+   "area": "data",
+   "zh": "1997亚洲金融危机条目提到马来西亚但未标记马来西亚。",
+   "en": "The 1997 Asian crisis event discussed Malaysia without the Malaysia tag.",
+   "status": "fixed",
+   "fix": "Every event now carries country codes assigned by rule and checked by test."
+  },
+  {
+   "id": "A07",
+   "severity": "medium",
+   "area": "code",
+   "zh": "页面用设备当前年份，而数据是静态的。",
+   "en": "The page used the device year although the data is static.",
+   "status": "fixed",
+   "fix": "A fixed coverage date (DATAMETA.coverage) drives periods, tenures and charts."
+  },
+  {
+   "id": "A08",
+   "severity": "medium",
+   "area": "data",
+   "zh": "2026年市场表现来自单一市场通讯。",
+   "en": "2026 market performance came from a single newsletter.",
+   "status": "partial",
+   "fix": "S&P figure replaced by sourced closes; other newsletter figures marked Pending verification."
+  },
+  {
+   "id": "A09",
+   "severity": "medium",
+   "area": "editorial",
+   "zh": "“最早、最大、最老”等表述缺少限定。",
+   "en": "Superlatives lacked geographic, chronological or definitional qualifications.",
+   "status": "fixed",
+   "fix": "Reworded (see correction log); remaining \"first office-holder\" statements are literal."
+  },
+  {
+   "id": "A10",
+   "severity": "medium",
+   "area": "design",
+   "zh": "深色模式下深绿色图线看不清。",
+   "en": "The dark green chart line was hard to see in dark mode.",
+   "status": "fixed",
+   "fix": "Chart colours come from theme variables; contrast checked by test."
+  },
+  {
+   "id": "A11",
+   "severity": "low",
+   "area": "design",
+   "zh": "时间色块过窄导致中文换行难看。",
+   "en": "Very narrow era blocks wrapped Chinese text badly.",
+   "status": "fixed",
+   "fix": "Era list with fixed minimum width."
+  },
+  {
+   "id": "A12",
+   "severity": "low",
+   "area": "i18n",
+   "zh": "双语模式下部分主标签和数值只有中文。",
+   "en": "Some bilingual displays showed Chinese-only primary labels and values.",
+   "status": "fixed",
+   "fix": "Values and labels print both languages in bilingual mode."
+  },
+  {
+   "id": "A13",
+   "severity": "medium",
+   "area": "offline",
+   "zh": "V1服务工作线程对缺失的脚本或数据也返回index.html。",
+   "en": "The V1 service worker returned index.html for any failed request, including scripts and data.",
+   "status": "fixed",
+   "fix": "HTML fallback only for page navigations (V1 itself left unchanged)."
+  },
+  {
+   "id": "A14",
+   "severity": "low",
+   "area": "offline",
+   "zh": "V1会删除同源下所有以finance-开头的缓存。",
+   "en": "V1 deletes every cache whose name starts with \"finance-\" on this origin.",
+   "status": "mitigated",
+   "fix": "Newer versions use different cache prefixes; V1 left unchanged."
+  },
+  {
+   "id": "A15",
+   "severity": "medium",
+   "area": "editorial",
+   "zh": "维基百科和YouTube搜索链接被当作资料链接。",
+   "en": "Wikipedia and YouTube search links stood in place of evidence.",
+   "status": "fixed",
+   "fix": "Kept only as further reading; evidence is listed separately under Sources."
+  },
+  {
+   "id": "A16",
+   "severity": "low",
+   "area": "data",
+   "zh": "国行总裁只写年份。",
+   "en": "Bank Negara governors had years only.",
+   "status": "fixed",
+   "fix": "Exact dates taken from Bank Negara's list (C032)."
+  },
+  {
+   "id": "A17",
+   "severity": "low",
+   "area": "i18n",
+   "zh": "“放水”等口语化表述。",
+   "en": "Casual wording such as \"放水\" in technical text.",
+   "status": "fixed",
+   "fix": "Replaced with precise terms."
+  },
+  {
+   "id": "A18",
+   "severity": "medium",
+   "area": "editorial",
+   "zh": "多数历史条目、人物生卒和财政部长任期仍未核对。",
+   "en": "Most historical entries, life dates and Treasury terms are still unchecked.",
+   "status": "open",
+   "fix": "Editorial backlog."
+  },
+  {
+   "id": "A19",
+   "severity": "low",
+   "area": "licence",
+   "zh": "商业使用前需逐项确认数据和媒体授权。",
+   "en": "Data and media licences need checking before commercial use.",
+   "status": "open",
+   "fix": "Licence register added; gold series before 1960 and press-quoted figures need review."
+  }
+ ],
+ "claims": [
+  {
+   "id": "C001",
+   "refs": [
+    "k:ffr"
+   ],
+   "status": "verified",
+   "zh": "2024年联邦基金有效利率年均值为5.14%。",
+   "en": "The effective federal funds rate averaged 5.14% in 2024.",
+   "sources": [
+    "fred"
+   ],
+   "observed": "2024",
+   "note": "Annual average of daily figures.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C002",
+   "refs": [
+    "k:ffr"
+   ],
+   "status": "verified",
+   "zh": "2025年联邦基金有效利率年均值为4.21%。",
+   "en": "The effective federal funds rate averaged 4.21% in 2025.",
+   "sources": [
+    "fred"
+   ],
+   "observed": "2025",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C003",
+   "refs": [
+    "r:Kevin Warsh",
+    "k:fed"
+   ],
+   "status": "verified",
+   "zh": "2026年12月9日FOMC以12比0加息25个基点，目标区间4.00%–4.25%。",
+   "en": "On 9 December 2026 the FOMC voted 12-0 to raise the target range by 0.25 point to 4.00-4.25%.",
+   "sources": [
+    "fomc1226"
+   ],
+   "observed": "2026-12-09",
+   "note": "A policy target range, not the effective rate.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C004",
+   "refs": [
+    "k:sp"
+   ],
+   "status": "verified",
+   "zh": "现代标普500指数于1957年3月4日推出。",
+   "en": "The modern S&P 500 launched on 4 March 1957.",
+   "sources": [
+    "spdji"
+   ],
+   "observed": "1957-03-04",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C005",
+   "refs": [
+    "k:sp"
+   ],
+   "status": "verified",
+   "zh": "其前身包括1923年周度编制的233股指数和1926年起每日编制的90股综合指数。",
+   "en": "Its predecessors were a weekly 233-stock index (1923) and a daily 90-stock composite (1926).",
+   "sources": [
+    "spdji"
+   ],
+   "observed": "1926",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C006",
+   "refs": [
+    "k:sp"
+   ],
+   "status": "verified",
+   "zh": "长期股价序列是日收盘价的月平均值，最新一个月为单日数值。",
+   "en": "The long equity series is a monthly average of daily closes; the latest month is a single day.",
+   "sources": [
+    "shiller"
+   ],
+   "observed": "2026-12",
+   "note": "So December values are not year-end closes.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C007",
+   "refs": [
+    "k:sp"
+   ],
+   "status": "crosschecked",
+   "zh": "标普500于2025年12月31日收于6,845.50点，全年上涨16.4%。",
+   "en": "The S&P 500 closed at 6,845.50 on 31 December 2025, up 16.4% in the year.",
+   "sources": [
+    "spx25",
+    "shiller"
+   ],
+   "observed": "2025-12-31",
+   "note": "Consistent with the December 2025 monthly average of 6,853.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C008",
+   "refs": [
+    "k:sp"
+   ],
+   "status": "crosschecked",
+   "zh": "2026年12月30日标普500收于7,331.44点，年内价格涨幅7.10%（最后一个交易日尚未收盘）。",
+   "en": "On 30 December 2026 the S&P 500 closed at 7,331.44, a 7.10% price gain so far in 2026 (the last session had not closed).",
+   "sources": [
+    "spx26",
+    "bnnb"
+   ],
+   "observed": "2026-12-30",
+   "note": "One source gives the level; the day's 0.8% fall is confirmed by a second.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C009",
+   "refs": [
+    "e:联邦储备法",
+    "k:fed"
+   ],
+   "status": "verified",
+   "zh": "威尔逊总统于1913年12月23日签署《联邦储备法》。",
+   "en": "President Wilson signed the Federal Reserve Act on 23 December 1913.",
+   "sources": [
+    "fh_act"
+   ],
+   "observed": "1913-12-23",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C010",
+   "refs": [
+    "k:fed"
+   ],
+   "status": "verified",
+   "zh": "1910年11月，银行家与财政部官员在杰基尔岛秘密起草方案。",
+   "en": "In November 1910 bankers and officials met secretly on Jekyll Island to draft a plan.",
+   "sources": [
+    "fh_act"
+   ],
+   "observed": "1910-11",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C011",
+   "refs": [
+    "e:协议",
+    "e:收益率",
+    "r:Thomas B. McCabe"
+   ],
+   "status": "verified",
+   "zh": "1942年起联储钉住国债利率；1951年3月4日财政部与联储发表协议声明结束钉住。",
+   "en": "The Fed pegged Treasury yields from 1942; the Treasury-Fed Accord of 4 March 1951 ended the peg.",
+   "sources": [
+    "fh_accord"
+   ],
+   "observed": "1951-03-04",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C012",
+   "refs": [
+    "e:1935",
+    "r:Marriner S. Eccles"
+   ],
+   "status": "verified",
+   "zh": "《1935年银行法》于8月23日签署，理事会改为现名，FOMC中理事占多数。",
+   "en": "The Banking Act of 1935, signed on 23 August, renamed the Board and gave governors a majority on the FOMC.",
+   "sources": [
+    "fh_1935"
+   ],
+   "observed": "1935-08-23",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C013",
+   "refs": [
+    "e:尼克松",
+    "e:黄金窗口"
+   ],
+   "status": "verified",
+   "zh": "1971年8月15日尼克松宣布暂停美元兑换黄金。",
+   "en": "On 15 August 1971 Nixon closed the gold window.",
+   "sources": [
+    "fh_gold"
+   ],
+   "observed": "1971-08-15",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C014",
+   "refs": [
+    "r:Paul A. Volcker",
+    "e:沃尔克",
+    "c:大通胀"
+   ],
+   "status": "verified",
+   "zh": "1979年10月FOMC改以准备金增长为操作目标；美国CPI同比于1980年3月见顶，接近15%。",
+   "en": "In October 1979 the FOMC moved to targeting reserves; CPI inflation peaked near 15% in March 1980.",
+   "sources": [
+    "fh_infl"
+   ],
+   "observed": "1980-03",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C015",
+   "refs": [
+    "e:挤兑",
+    "e:新政",
+    "c:大萧条"
+   ],
+   "status": "verified",
+   "zh": "1933年3月6日全国银行假期开始；3月9日通过《紧急银行法》；约4,000家银行再未重开。",
+   "en": "A national bank holiday began on 6 March 1933; the Emergency Banking Act passed on 9 March; about 4,000 banks never reopened.",
+   "sources": [
+    "fh_hol"
+   ],
+   "observed": "1933-03",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C016",
+   "refs": [
+    "e:华尔街崩盘",
+    "c:大萧条"
+   ],
+   "status": "verified",
+   "zh": "道指1929年9月3日见顶381.17点，1932年7月8日见底41.22点（约跌89%），1954年11月23日才收复高点。",
+   "en": "The Dow peaked at 381.17 on 3 September 1929, bottomed at 41.22 on 8 July 1932 (down about 89%) and regained the peak on 23 November 1954.",
+   "sources": [
+    "fh_1929"
+   ],
+   "observed": "1954-11-23",
+   "note": "Price index, not total return.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C017",
+   "refs": [
+    "e:黑色星期一",
+    "c:黑色星期一"
+   ],
+   "status": "verified",
+   "zh": "1987年10月19日道指单日下跌22.6%（508点）。",
+   "en": "On 19 October 1987 the Dow fell 22.6% (508 points).",
+   "sources": [
+    "fh_1987"
+   ],
+   "observed": "1987-10-19",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C018",
+   "refs": [
+    "e:1907",
+    "c:1907"
+   ],
+   "status": "verified",
+   "zh": "1907年10月22日尼克博克信托停业，活期拆借利率一度升至100%。",
+   "en": "Knickerbocker Trust suspended on 22 October 1907; the call money rate reached 100%.",
+   "sources": [
+    "fh_1907"
+   ],
+   "observed": "1907-10",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C019",
+   "refs": [
+    "c:全球金融危机",
+    "k:gfc"
+   ],
+   "status": "verified",
+   "zh": "美国房价1998至2006年上涨一倍多，2007年一季度至2011年二季度全国下跌超过五分之一。",
+   "en": "US house prices more than doubled 1998-2006 and fell by over a fifth nationally from 2007 to 2011.",
+   "sources": [
+    "fh_gr"
+   ],
+   "observed": "2011-06",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C020",
+   "refs": [
+    "c:全球金融危机",
+    "e:全球金融危机",
+    "k:gfc"
+   ],
+   "status": "verified",
+   "zh": "衰退始于2007年12月、止于2009年6月，实际GDP峰谷下跌4.3%，失业率升至10%。",
+   "en": "The recession ran from December 2007 to June 2009; GDP fell 4.3% peak to trough and unemployment reached 10%.",
+   "sources": [
+    "fh_gr",
+    "nber"
+   ],
+   "observed": "2009-06",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C021",
+   "refs": [
+    "e:零利率",
+    "r:Ben S. Bernanke"
+   ],
+   "status": "verified",
+   "zh": "2008年底联邦基金目标降至0–0.25%，11月起开始大规模资产购买。",
+   "en": "The target range reached 0-0.25% by end-2008; large-scale asset purchases began in November 2008.",
+   "sources": [
+    "fh_gr"
+   ],
+   "observed": "2008-12",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C022",
+   "refs": [
+    "e:雷曼",
+    "k:gfc"
+   ],
+   "status": "verified",
+   "zh": "2008年9月16日联储授权向AIG提供最高850亿美元贷款，政府获79.9%股权。",
+   "en": "On 16 September 2008 the Fed authorised up to $85 billion for AIG; the government took a 79.9% equity interest.",
+   "sources": [
+    "fed_aig"
+   ],
+   "observed": "2008-09-16",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C023",
+   "refs": [
+    "k:gfc"
+   ],
+   "status": "verified",
+   "zh": "2008年9月16日，持有7.85亿美元雷曼债券的Reserve Primary基金净值跌破1美元。",
+   "en": "The Reserve Primary Fund, holding $785 million of Lehman paper, broke the buck on 16 September 2008.",
+   "sources": [
+    "sec_rpf"
+   ],
+   "observed": "2008-09-16",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C024",
+   "refs": [
+    "k:gfc"
+   ],
+   "status": "verified",
+   "zh": "2007年4月，次贷大户New Century申请破产。",
+   "en": "New Century Financial, a leading subprime lender, filed for bankruptcy in April 2007.",
+   "sources": [
+    "fh_sub"
+   ],
+   "observed": "2007-04",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C025",
+   "refs": [
+    "c:亚洲金融危机",
+    "e:亚洲金融危机",
+    "k:afc"
+   ],
+   "status": "verified",
+   "zh": "1997年7月2日泰铢贬值，危机爆发。",
+   "en": "Thailand devalued the baht on 2 July 1997.",
+   "sources": [
+    "fh_afc"
+   ],
+   "observed": "1997-07-02",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C026",
+   "refs": [
+    "k:afc"
+   ],
+   "status": "verified",
+   "zh": "国际社会为泰国、印尼、韩国筹集约1,180亿美元贷款。",
+   "en": "About $118 billion in loans was mobilised for Thailand, Indonesia and South Korea.",
+   "sources": [
+    "fh_afc"
+   ],
+   "observed": "1998",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C027",
+   "refs": [
+    "k:afc"
+   ],
+   "status": "verified",
+   "zh": "1997年12月24日纽约联储召集会议，美国银行同意对韩国短期贷款展期。",
+   "en": "On 24 December 1997 the New York Fed hosted the meeting at which US banks agreed to roll over Korean loans.",
+   "sources": [
+    "fh_afc"
+   ],
+   "observed": "1997-12-24",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C028",
+   "refs": [
+    "k:afc",
+    "c:亚洲金融危机"
+   ],
+   "status": "verified",
+   "zh": "1997年7月14日马来西亚国行放手让令吉贬值，而非大幅加息。",
+   "en": "On 14 July 1997 Bank Negara let the ringgit fall rather than raise rates sharply.",
+   "sources": [
+    "bnm_dg"
+   ],
+   "observed": "1997-07-14",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C029",
+   "refs": [
+    "e:资本管制",
+    "k:afc"
+   ],
+   "status": "verified",
+   "zh": "1998年9月1日实施外汇管制，9月2日令吉固定在1美元兑3.80（8月底为4.22）。",
+   "en": "Exchange controls began on 1 September 1998; on 2 September the ringgit was fixed at RM3.80 per dollar (RM4.22 at end-August).",
+   "sources": [
+    "bnm_dg",
+    "bnm_ctl"
+   ],
+   "observed": "1998-09-02",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C030",
+   "refs": [
+    "k:afc"
+   ],
+   "status": "verified",
+   "zh": "危机前马来西亚经常账赤字1995年占GNP 10%、1996年5%；银行不良贷款率3.6%。",
+   "en": "Malaysia's current account deficit was 10% of GNP in 1995 and 5% in 1996; bank non-performing loans were 3.6%.",
+   "sources": [
+    "bnm_dg"
+   ],
+   "observed": "1996",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C031",
+   "refs": [
+    "e:林吉特脱钩",
+    "e:汇改"
+   ],
+   "status": "verified",
+   "zh": "2005年7月21日马来西亚结束固定汇率，改行有管理浮动。",
+   "en": "On 21 July 2005 Malaysia ended the peg and adopted a managed float.",
+   "sources": [
+    "bnm_float"
+   ],
+   "observed": "2005-07-21",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C032",
+   "refs": [
+    "k:bnm"
+   ],
+   "status": "verified",
+   "zh": "国行历任总裁任期与官网一致。",
+   "en": "Bank Negara governors' terms match the Bank's own list.",
+   "sources": [
+    "bnm_gov"
+   ],
+   "observed": "2023",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C033",
+   "refs": [
+    "k:opr"
+   ],
+   "status": "verified",
+   "zh": "马来西亚隔夜政策利率为2.75%（2026年11月5日决定）。",
+   "en": "Malaysia's Overnight Policy Rate is 2.75% (decision of 5 November 2026).",
+   "sources": [
+    "bnm_opr"
+   ],
+   "observed": "2026-11-05",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C034",
+   "refs": [
+    "k:mycpi"
+   ],
+   "status": "crosschecked",
+   "zh": "马来西亚2025年通胀约1.4%。",
+   "en": "Malaysian consumer inflation was about 1.4% in 2025.",
+   "sources": [
+    "dosm",
+    "wb"
+   ],
+   "observed": "2025",
+   "note": "DOSM 1.4%; World Bank 1.38%.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C035",
+   "refs": [
+    "e:硅谷银行",
+    "c:通胀与银行"
+   ],
+   "status": "verified",
+   "zh": "硅谷银行于2023年3月10日关闭；3月9日流出逾400亿美元，约94%存款未受保险。",
+   "en": "SVB was closed on 10 March 2023; over $40 billion left on 9 March and about 94% of deposits were uninsured.",
+   "sources": [
+    "fed_svb"
+   ],
+   "observed": "2023-03-10",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C036",
+   "refs": [
+    "e:日本泡沫",
+    "k:japan"
+   ],
+   "status": "verified",
+   "zh": "日经指数1989年12月29日收于38,915.87点，直到2024年2月22日才超越。",
+   "en": "The Nikkei closed at 38,915.87 on 29 December 1989 and did not pass it until 22 February 2024.",
+   "sources": [
+    "nikkei"
+   ],
+   "observed": "2024-02-22",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C037",
+   "refs": [
+    "e:1MDB",
+    "k:1mdb"
+   ],
+   "status": "crosschecked",
+   "zh": "高等法院2025年12月26日裁定纳吉25项1MDB控罪成立，判监15年并罚款约114亿令吉；上诉进行中。",
+   "en": "On 26 December 2025 the High Court convicted Najib on 25 1MDB charges (15 years, about RM11.4 billion fine); an appeal is pending.",
+   "sources": [
+    "mm1mdb",
+    "gutzy"
+   ],
+   "observed": "2026-09-25",
+   "note": "A High Court conviction under appeal is not final.",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C038",
+   "refs": [
+    "k:1mdb"
+   ],
+   "status": "crosschecked",
+   "zh": "SRC案定罪经联邦法院维持（2022年）；2024年赦免局将刑期由12年减为6年。",
+   "en": "The SRC conviction was upheld by the Federal Court in 2022; in 2024 the Pardons Board cut the term from 12 to 6 years.",
+   "sources": [
+    "mm1mdb",
+    "gutzy"
+   ],
+   "observed": "2024-01",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C039",
+   "refs": [
+    "k:1mdb"
+   ],
+   "status": "pending",
+   "zh": "2026年9月国家元首批准其以居家服刑方式服完SRC刑期。",
+   "en": "In September 2026 a conditional pardon allowing house arrest for the rest of the SRC term was reported.",
+   "sources": [
+    "gutzy"
+   ],
+   "observed": "2026-09-18",
+   "note": "Single press source; needs an official confirmation.",
+   "retrieved": "2026-12-31",
+   "verified": null,
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C040",
+   "refs": [
+    "k:gold"
+   ],
+   "status": "crosschecked",
+   "zh": "金价月均值2026年2月首次突破5,000美元。",
+   "en": "The monthly average gold price first passed $5,000 in February 2026.",
+   "sources": [
+    "gold"
+   ],
+   "observed": "2026-02",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  },
+  {
+   "id": "C041",
+   "refs": [
+    "k:recession"
+   ],
+   "status": "verified",
+   "zh": "NBER认定1857年以来34次美国衰退的起止月份。",
+   "en": "NBER dates 34 US recessions since 1857.",
+   "sources": [
+    "nber"
+   ],
+   "observed": "2020-04",
+   "note": "",
+   "retrieved": "2026-12-31",
+   "verified": "2026-12-31",
+   "history": [
+    "2026-12-31 created"
+   ]
+  }
+ ],
+ "sources": {
+  "fred": {
+   "publisher": "Federal Reserve Bank of St. Louis (FRED)",
+   "title": "Federal Funds Effective Rate, annual (RIFSPFFNA)",
+   "url": "https://fred.stlouisfed.org/data/RIFSPFFNA",
+   "kind": "official data"
+  },
+  "fomc1226": {
+   "publisher": "Federal Reserve Board",
+   "title": "FOMC statement, 9 December 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "kind": "official"
+  },
+  "spdji": {
+   "publisher": "S&P Dow Jones Indices",
+   "title": "Icons: The S&P 500 and The Dow",
+   "url": "https://www.spglobal.com/spdji/en/index-literacy/the-sp-500-and-the-dow/",
+   "kind": "index provider"
+  },
+  "shiller": {
+   "publisher": "DataHub / Robert Shiller",
+   "title": "S&P 500 dataset notes",
+   "url": "https://datahub.io/core/s-and-p-500",
+   "kind": "research dataset"
+  },
+  "spx25": {
+   "publisher": "Yahoo Finance",
+   "title": "Wall Street falls in light trading on the final day of 2025",
+   "url": "https://finance.yahoo.com/news/asian-shares-trade-mixed-exchanges-022129270.html",
+   "kind": "press"
+  },
+  "spx26": {
+   "publisher": "CEO Economy",
+   "title": "NYSE market close, 30 December 2026",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30",
+   "kind": "press"
+  },
+  "bnnb": {
+   "publisher": "BNN Bloomberg",
+   "title": "Wall Street's losses mount in final stretch of 2026",
+   "url": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+   "kind": "press"
+  },
+  "fh_act": {
+   "publisher": "Federal Reserve History",
+   "title": "Federal Reserve Act Signed into Law",
+   "url": "https://www.federalreservehistory.org/essays/federal-reserve-act-signed",
+   "kind": "central bank history"
+  },
+  "fh_accord": {
+   "publisher": "Federal Reserve History",
+   "title": "The Treasury-Fed Accord",
+   "url": "https://www.federalreservehistory.org/essays/treasury-fed-accord",
+   "kind": "central bank history"
+  },
+  "fh_1935": {
+   "publisher": "Federal Reserve History",
+   "title": "Banking Act of 1935",
+   "url": "https://www.federalreservehistory.org/essays/banking-act-of-1935",
+   "kind": "central bank history"
+  },
+  "fh_gold": {
+   "publisher": "Federal Reserve History",
+   "title": "Nixon Ends Convertibility of US Dollars to Gold",
+   "url": "https://www.federalreservehistory.org/essays/gold-convertibility-ends",
+   "kind": "central bank history"
+  },
+  "fh_infl": {
+   "publisher": "Federal Reserve History",
+   "title": "The Great Inflation",
+   "url": "https://www.federalreservehistory.org/essays/great-inflation",
+   "kind": "central bank history"
+  },
+  "fh_hol": {
+   "publisher": "Federal Reserve History",
+   "title": "Bank Holiday of 1933",
+   "url": "https://www.federalreservehistory.org/essays/bank-holiday-of-1933",
+   "kind": "central bank history"
+  },
+  "fh_1929": {
+   "publisher": "Federal Reserve History",
+   "title": "Stock Market Crash of 1929",
+   "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1929",
+   "kind": "central bank history"
+  },
+  "fh_1987": {
+   "publisher": "Federal Reserve History",
+   "title": "Stock Market Crash of 1987",
+   "url": "https://www.federalreservehistory.org/essays/stock-market-crash-of-1987",
+   "kind": "central bank history"
+  },
+  "fh_1907": {
+   "publisher": "Federal Reserve History",
+   "title": "The Panic of 1907",
+   "url": "https://www.federalreservehistory.org/essays/panic-of-1907",
+   "kind": "central bank history"
+  },
+  "fh_gr": {
+   "publisher": "Federal Reserve History",
+   "title": "The Great Recession and Its Aftermath (J. Weinberg)",
+   "url": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+   "kind": "central bank history"
+  },
+  "fh_sub": {
+   "publisher": "Federal Reserve History",
+   "title": "Subprime Mortgage Crisis (J. Duca)",
+   "url": "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis",
+   "kind": "central bank history"
+  },
+  "fh_afc": {
+   "publisher": "Federal Reserve History",
+   "title": "Asian Financial Crisis (M. Carson, J. Clark)",
+   "url": "https://www.federalreservehistory.org/essays/asian-financial-crisis",
+   "kind": "central bank history"
+  },
+  "fed_aig": {
+   "publisher": "Federal Reserve Board",
+   "title": "Press release on AIG lending, 16 September 2008",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20080916a.htm",
+   "kind": "official"
+  },
+  "sec_rpf": {
+   "publisher": "US SEC",
+   "title": "SEC charges operators of Reserve Primary Fund",
+   "url": "https://www.sec.gov/newsroom/press-releases/2009-104-sec-charges-operators-reserve-primary-fund-fraud",
+   "kind": "official"
+  },
+  "fed_svb": {
+   "publisher": "Federal Reserve Board",
+   "title": "Review of supervision of Silicon Valley Bank: evolution of SVB",
+   "url": "https://www.federalreserve.gov/publications/2023-April-SVB-Evolution-of-Silicon-Valley-Bank.htm",
+   "kind": "official"
+  },
+  "bnm_dg": {
+   "publisher": "Bank Negara Malaysia",
+   "title": "Deputy Governor's speech: managing the Asian financial crisis (Nov 1998)",
+   "url": "https://www.bnm.gov.my/-/deputy-governor-s-speech-at-the-international-conference-on-managing-the-asian-financial-crisis-lessons-challenges-",
+   "kind": "central bank"
+  },
+  "bnm_ctl": {
+   "publisher": "Bank Negara Malaysia",
+   "title": "Measures to Regain Monetary Independence (1 Sep 1998)",
+   "url": "https://www.bnm.gov.my/news-publications/all-news/measures-to-regain-monetary-independence/",
+   "kind": "official"
+  },
+  "bnm_float": {
+   "publisher": "Bank Negara Malaysia",
+   "title": "Malaysia adopts a managed float for the ringgit",
+   "url": "https://www.bnm.gov.my/-/malaysia-adopts-a-managed-float-for-the-ringgit-exchange-rate",
+   "kind": "official"
+  },
+  "bnm_gov": {
+   "publisher": "Bank Negara Malaysia",
+   "title": "Past Governors",
+   "url": "https://www.bnm.gov.my/about-us/governor/past-governors/",
+   "kind": "official"
+  },
+  "bnm_opr": {
+   "publisher": "Bank Negara Malaysia",
+   "title": "OPR decisions",
+   "url": "https://www.bnm.gov.my/monetary-stability/opr-decisions",
+   "kind": "official"
+  },
+  "dosm": {
+   "publisher": "Department of Statistics Malaysia",
+   "title": "Analysis of annual Consumer Price Index 2025",
+   "url": "https://www.dosm.gov.my/portal-main/release-content/analysis-of-annual-consumer-price-index-malaysia-2025",
+   "kind": "official data"
+  },
+  "wb": {
+   "publisher": "World Bank (via datasets/inflation)",
+   "title": "Consumer price inflation, annual %",
+   "url": "https://github.com/datasets/inflation",
+   "kind": "official data mirror"
+  },
+  "nikkei": {
+   "publisher": "Nippon.com",
+   "title": "Nikkei sets first record high since 1989",
+   "url": "https://www.nippon.com/en/japan-data/h01927/nikkei-index-sets-first-record-high-since-1989.html",
+   "kind": "press"
+  },
+  "mm1mdb": {
+   "publisher": "Malay Mail",
+   "title": "Najib's 1MDB trial: from first charge to High Court sentence",
+   "url": "https://www.malaymail.com/news/malaysia/2025/12/27/najibs-1mdb-trial-from-first-charge-to-final-high-court-sentence/203366",
+   "kind": "press"
+  },
+  "gutzy": {
+   "publisher": "Gutzy Asia",
+   "title": "Najib seeks to delay jail term and fine until appeals end (25 Sep 2026)",
+   "url": "https://gutzy.asia/2026/09/25/malaysia-s-najib-razak-seeks-to-delay-15-year-jail-term-and-rm-11-38-billion-1-mdb-fine-until-appeals-end",
+   "kind": "press"
+  },
+  "nber": {
+   "publisher": "NBER",
+   "title": "US Business Cycle Expansions and Contractions",
+   "url": "https://www.nber.org/research/data/us-business-cycle-expansions-and-contractions",
+   "kind": "research body"
+  },
+  "gold": {
+   "publisher": "DataHub / World Bank",
+   "title": "Gold prices dataset notes",
+   "url": "https://github.com/datasets/gold-prices",
+   "kind": "official data mirror"
+  }
+ },
+ "corrections": [
+  {
+   "date": "2026-12-31",
+   "before": "危机与大放水",
+   "after": "危机与量化宽松"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First coins",
+   "after": "Early coins"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "疫情大放水",
+   "after": "疫情时期超宽松政策"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "最早的铸币",
+   "after": "早期铸币"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "汉代五铢钱成为历史上寿命最长的货币之一。",
+   "after": "汉代五铢钱成为中国历史上沿用最久的钱币类型之一。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The Han wuzhu coin becomes one of the longest-lived currencies in history.",
+   "after": "The Han wuzhu coin becomes one of the longest-used coin types in Chinese history."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "是最早的“最后贷款人”做法之一",
+   "after": "常被视为“最后贷款人”做法的早期例子"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "这是最早的政府纸币。",
+   "after": "一般认为这是世界上最早的政府纸币。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "It is the first government-issued paper money.",
+   "after": "It is widely regarded as the first government-issued paper money."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "世界上仍在营业的最古老银行。",
+   "after": "常被称为现存仍在营业的最古老银行（1472年起）。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Siena opens what is now the oldest operating bank.",
+   "after": "Siena opens what is often called the oldest bank still operating."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "第一只公开交易的股票",
+   "after": "早期公开交易的股票"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First traded shares",
+   "after": "Early publicly traded shares"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "发行欧洲最早的银行券",
+   "after": "发行欧洲最早的一批银行券"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Issues Europe's first banknotes,",
+   "after": "Issues what are usually called Europe's first banknotes,"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The oldest central bank still working.",
+   "after": "Usually cited as the oldest central bank still operating."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "最早的股市专著。",
+   "after": "一般认为是最早的股市专著。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "the first stock market book.",
+   "after": "often called the first book about a stock market."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "美国第一家特许银行。",
+   "after": "美国首家获邦联国会特许的银行。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The first chartered US bank.",
+   "after": "The first bank chartered by the US Congress of the Confederation."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "中国人自办的第一家现代银行。",
+   "after": "一般认为是中国人自办的第一家现代银行。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The first modern bank run by Chinese.",
+   "after": "Usually regarded as the first modern bank run by Chinese."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "摩根组建首个十亿美元公司。",
+   "after": "摩根组建常被称为首家资本超过十亿美元的公司。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Morgan forms the first billion-dollar company.",
+   "after": "Morgan forms what is often called the first billion-dollar corporation."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "第一只开放式基金",
+   "after": "美国早期开放式基金"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First open-end fund",
+   "after": "An early US open-end fund"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "史上最高通胀",
+   "after": "有记录以来最严重的恶性通胀（按月计）"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The worst on record;",
+   "after": "The highest monthly inflation on record;"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "第一家对冲基金",
+   "after": "一般认为的首家对冲基金"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First hedge fund",
+   "after": "What is usually called the first hedge fund"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "最早的通用签账卡。",
+   "after": "早期的通用签账卡。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The first general charge card.",
+   "after": "An early general-purpose charge card."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首笔欧洲美元债券在伦敦发行。",
+   "after": "一般认为的首笔欧洲债券在伦敦上市。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The first Eurodollar bond in London.",
+   "after": "What is usually called the first Eurobond, in London."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首台ATM",
+   "after": "早期自动取款机"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First cash machine",
+   "after": "An early cash machine"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首个电子报价股市。",
+   "after": "美国首个电子报价股票市场。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The first electronic quotation market.",
+   "after": "The first US electronic stock quotation market."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首只散户指数基金",
+   "after": "美国首只面向散户的指数基金"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First retail index fund",
+   "after": "First US index mutual fund for small investors"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首宗货币互换",
+   "after": "标志性的货币互换"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First big currency swap",
+   "after": "A landmark currency swap"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首家伊斯兰银行开业。",
+   "after": "马来西亚首家伊斯兰银行开业。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首个银行资本充足率国际规则。",
+   "after": "巴塞尔委员会首个银行资本充足率国际标准。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First international rules on how much capital banks must hold.",
+   "after": "The Basel Committee's first international capital standard for banks."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首只ETF",
+   "after": "早期ETF"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First ETF",
+   "after": "An early ETF"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "英国百年来首次大型挤兑。",
+   "after": "英国一百多年来首次大型银行挤兑。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "40年来最快加息",
+   "after": "1980年代初以来最快的美国加息"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Fastest hikes in 40 years",
+   "after": "Fastest US rate rises since the early 1980s"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "任期最长。",
+   "after": "任期最长的联储主席。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The longest serving chair,",
+   "after": "The longest-serving Fed chair to date,"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首位女主席",
+   "after": "美联储首位女性主席"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The first woman chair;",
+   "after": "The first woman to chair the Federal Reserve;"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "现存最老的央行。",
+   "after": "一般认为是现存最古老的央行。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The oldest central bank still running.",
+   "after": "Usually cited as the oldest central bank still operating."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "最早交易公司股票。",
+   "after": "早期交易公司股票的交易所。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First to trade company shares.",
+   "after": "An early venue for trading company shares."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "西雅那牧山银行",
+   "after": "锡耶纳牧山银行"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "现存最老银行。",
+   "after": "常被称为现存最古老的银行。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The oldest bank still open.",
+   "after": "Often called the oldest bank still operating."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "美国资产最大的银行。",
+   "after": "按总资产计美国最大的银行（2020年代）。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The largest US bank by assets.",
+   "after": "The largest US bank by total assets (2020s)."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "马来西亚最大银行。",
+   "after": "按总资产计马来西亚最大的银行之一。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Malaysia's largest bank.",
+   "after": "One of Malaysia's largest banks by assets."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "资产规模全球最大。",
+   "after": "按总资产计长期居全球银行首位。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The world's largest by assets.",
+   "after": "Long ranked the world's largest bank by assets."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "全球最大资产管理公司。",
+   "after": "按管理资产计全球最大的资产管理公司之一。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The largest asset manager.",
+   "after": "Among the largest asset managers by assets managed."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "首只散户指数基金募资",
+   "after": "美国首只面向散户的指数基金募资"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Longest serving. ",
+   "after": "The longest-serving Fed chair to date. "
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First woman in the chair.",
+   "after": "First woman to chair the Federal Reserve."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "40年最高通胀",
+   "after": "约40年来美国最高通胀"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "第一次缩表",
+   "after": "危机后首次缩表"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "选前放水",
+   "after": "选举前放松货币"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "The largest market by daily volume.",
+   "after": "Usually measured as the largest financial market by daily turnover."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "日成交最大的市场",
+   "after": "通常认为是日成交额最大的金融市场"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Among the first coins, about 600 BC.",
+   "after": "Among the earliest known coins, about 600 BC."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "Jiaozi, the first paper money.",
+   "after": "Jiaozi, usually regarded as the first government paper money."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "交子，最早的纸币。",
+   "after": "交子，一般认为是最早的政府纸币。"
+  },
+  {
+   "date": "2026-12-31",
+   "before": "First share market, 1602.",
+   "after": "An early share market, trading Dutch East India Company shares from 1602."
+  },
+  {
+   "date": "2026-12-31",
+   "before": "1602年最早的股票市场。",
+   "after": "1602年起交易东印度公司股票的早期股市。"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+# a|b|type(fam/work/appoint/ally/rival/infl)|zh|en
+汉密尔顿|杰克逊|rival|汉密尔顿的国家银行思路，被杰克逊终结|Jackson ended the bank idea Hamilton began
+汉密尔顿|亚当·斯密|infl|建国理财时读过斯密，但主张扶持产业|Read Smith but favoured support for industry
+亚当·斯密|李嘉图|infl|李嘉图读《国富论》后转向经济学|Ricardo turned to economics after reading Smith
+约翰·劳|牛顿|ally|同一时代的两场泡沫与货币实验|Money experiments and bubbles of the same years
+罗伯特·皮尔|李嘉图|infl|金本位政策受李嘉图观点影响|Gold policy drew on Ricardo's views
+内森·罗斯柴尔德|罗伯特·皮尔|work|政府融资与金融城往来|Government finance in the City
+白芝浩|罗伯特·皮尔|infl|《伦巴第街》讨论皮尔银行法下的危机处理|Lombard Street weighs crises under Peel's Act
+J.P.摩根|雅各布·希夫|rival|铁路控制权之争|Fought for control of railways
+J.P.摩根|本杰明·斯特朗|work|1907年斯特朗协助摩根查账|Strong checked books for Morgan in 1907
+奥尔德里奇|保罗·沃伯格|work|杰基尔岛共同起草方案|Drafted the plan together at Jekyll Island
+奥尔德里奇|本杰明·斯特朗|work|杰基尔岛方案与联储筹建|The Jekyll Island plan and the Fed's launch
+卡特·格拉斯|保罗·沃伯格|work|联储法的起草与讨论|Shaping the Federal Reserve Act
+卡特·格拉斯|佩科拉|ally|1933年改革的两股力量|Two forces behind the 1933 reforms
+本杰明·斯特朗|蒙塔古·诺曼|ally|两位央行行长密切合作稳定金本位|Close partners in restoring gold
+本杰明·斯特朗|沙赫特|work|协调德国货币稳定|Coordinated German stabilisation
+蒙塔古·诺曼|沙赫特|ally|支持德国马克稳定|Backed the mark's stabilisation
+凯恩斯|怀特|rival|布雷顿森林两套方案交锋|Rival plans at Bretton Woods
+凯恩斯|哈耶克|rival|萧条成因与对策的大论战|The great debate on slumps
+凯恩斯|牛顿|infl|凯恩斯收藏并研究牛顿手稿|Keynes collected and studied Newton's papers
+凯恩斯|欧文·费雪|rival|对货币与萧条有不同解释|Different accounts of money and slumps
+熊彼特|明斯基|infl|明斯基曾受教于熊彼特|Schumpeter taught Minsky
+凯恩斯|明斯基|infl|明斯基重读凯恩斯的不确定性|Minsky reread Keynes on uncertainty
+明斯基|金德尔伯格|infl|危机史借用明斯基模型|Kindleberger's history uses Minsky's model
+米尔顿·弗里德曼|安娜·施瓦茨|work|合著《美国货币史》|Co-wrote the monetary history
+米尔顿·弗里德曼|凯恩斯|rival|货币主义挑战凯恩斯主义|Monetarism against Keynesianism
+米尔顿·弗里德曼|欧文·费雪|infl|继承货币数量论|Built on Fisher's quantity theory
+米尔顿·弗里德曼|沃尔克|infl|1979年紧缩借用货币总量目标|The 1979 squeeze used money targets
+伯恩斯|米尔顿·弗里德曼|work|师生关系，后在政策上分歧|Teacher and student who later differed
+伯南克|米尔顿·弗里德曼|infl|承诺联储不再重犯大萧条错误|Promised the Fed would not repeat the Depression
+埃克尔斯|摩根索|rival|联储与财政部争政策主导权|Fed and Treasury contested control
+埃克尔斯|凯恩斯|ally|都主张财政支出对抗萧条|Both backed spending against the slump
+麦凯布|马丁|work|协议后马丁接任主席|Martin succeeded after the Accord
+马丁|沃尔克|work|沃尔克在马丁时代进入政策圈|Volcker rose during Martin's years
+约瑟夫·肯尼迪|佩科拉|work|佩科拉听证后肯尼迪掌SEC|Kennedy ran the SEC created after the hearings
+怀特|摩根索|work|怀特是摩根索的核心助手|White was Morgenthau's key aide
+宋子文|孔祥熙|fam|姻亲，先后掌管民国财政|Relatives by marriage who ran China's finances
+马科维茨|夏普|work|夏普在其基础上提出CAPM|Sharpe built CAPM on his work
+法玛|席勒|rival|2013年同获诺奖，观点相反|Shared a 2013 Nobel with opposite views
+法玛|约翰·博格尔|infl|有效市场为指数投资提供理论支持|Efficient markets supported indexing
+格雷厄姆|沃伦·巴菲特|work|师生与雇主|Teacher and employer
+沃伦·巴菲特|查理·芒格|ally|伯克希尔数十年搭档|Partners at Berkshire for decades
+沃伦·巴菲特|约翰·博格尔|ally|巴菲特公开推荐指数基金|Buffett praised index funds
+索罗斯|马哈迪|rival|1997年马哈迪指责投机者|Mahathir blamed speculators in 1997
+索罗斯|达利欧|infl|宏观对冲基金的两代代表|Two generations of macro investing
+米尔肯|沃尔特·瑞斯顿|infl|金融创新时代的代表|Figures of the innovation era
+沃尔克|格林斯潘|work|前后任联储主席|Successive Fed chairs
+沃尔克|伯恩斯|rival|沃尔克扭转了伯恩斯时代的通胀|Volcker undid the inflation of the Burns years
+沃尔克|盖特纳|infl|沃尔克规则纳入危机后改革|The Volcker Rule entered the reforms
+格林斯潘|伯南克|work|前后任|Predecessor and successor
+伯南克|耶伦|work|耶伦任副主席后接班|Yellen was vice chair, then chair
+伯南克|保尔森|ally|2008年联手救市|Fought the 2008 crisis together
+伯南克|盖特纳|ally|2008年救市三人组|The 2008 crisis team
+保尔森|盖特纳|work|财政部长交接|Treasury handover
+希拉·贝尔|盖特纳|rival|救助方式上的分歧|Disagreed over rescues
+耶伦|鲍威尔|work|前后任主席|Successive chairs
+鲍威尔|沃什|work|前后任主席|Successive chairs
+沃什|伯南克|work|危机时任理事，与伯南克共事|A governor under Bernanke in the crisis
+沃什|贝森特|work|现任联储与财政部掌门|Head the Fed and Treasury today
+拉里·芬克|杰米·戴蒙|work|当代华尔街两大人物|Two leading figures of today's Wall Street
+德拉吉|特里谢|work|前后任欧央行行长|Successive ECB presidents
+德拉吉|拉加德|work|前后任欧央行行长|Successive ECB presidents
+杜伊森贝赫|特里谢|work|前后任|Successive presidents
+马克·卡尼|德拉吉|ally|后危机时代的央行合作|Post-crisis central bank cooperation
+黑田东彦|植田和男|work|前后任日银总裁|Successive BOJ governors
+朱镕基|周小川|work|金融改革的前后两代|Two generations of reform
+周小川|易纲|work|前后任行长|Successive governors
+易纲|潘功胜|work|前后任行长|Successive governors
+依斯迈阿里|贾法胡申|work|国行前后期掌门|Earlier and later governors
+贾法胡申|洁蒂|work|洁蒂在国行成长|Zeti rose within the bank
+洁蒂|马哈迪|work|1998年管制时期执行者|Implemented policy during the 1998 controls
+洁蒂|莫哈末依布拉欣|work|前后任行长|Successive governors
+马云|中本聪|infl|移动支付与加密货币两条新路|Two new paths for money
+中本聪|布特林|infl|以太坊受比特币启发|Ethereum grew from bitcoin's idea
+马斯克|中本聪|infl|公开评论影响加密货币价格|His comments moved crypto prices
+王安石|桑弘羊|infl|国家介入经济的先例|An earlier case of state finance
+张居正|王安石|infl|两场著名财政改革|Two famous fiscal reforms
+帕乔利|科西莫·美第奇|infl|美第奇式记账被总结成书|The bookkeeping the Medici used
+斐波那契|帕乔利|infl|商业算术的传承|The line of merchant arithmetic
+雅各布·富格尔|科西莫·美第奇|infl|意大利式银行传到德意志|Italian banking moves north
